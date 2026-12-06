@@ -1,0 +1,416 @@
+{
+  "cross_split": {
+    "campaign_overlap": {
+      "BENIGN": [
+        "dev",
+        "holdout"
+      ]
+    },
+    "environment_overlap": {},
+    "exact_feature_tuple_overlap_examples": [
+      {
+        "feature_tuple": [
+          2.0,
+          2.0,
+          0.0,
+          1000000.0,
+          62.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          3.0,
+          2.0,
+          0.0,
+          666666.6667,
+          62.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          4.0,
+          2.0,
+          0.0,
+          500000.0,
+          62.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          15.0,
+          12.0,
+          0.0,
+          800000.0,
+          45.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          17.0,
+          12.0,
+          0.0,
+          705882.3529,
+          39.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          18.0,
+          12.0,
+          0.0,
+          666666.6667,
+          50.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          19.0,
+          12.0,
+          0.0,
+          631578.9474,
+          50.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          20.0,
+          12.0,
+          0.0,
+          600000.0,
+          235.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          24.0,
+          13.0,
+          0.0,
+          541666.6667,
+          216.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          48.0,
+          2.0,
+          0.0,
+          41666.66667,
+          62.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          158.0,
+          2.0,
+          2.0,
+          25316.4557,
+          53.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          161.0,
+          2.0,
+          2.0,
+          24844.7205,
+          48.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          172.0,
+          2.0,
+          2.0,
+          23255.81395,
+          52.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          180.0,
+          2.0,
+          2.0,
+          22222.22222,
+          105.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          203.0,
+          2.0,
+          2.0,
+          19704.4335,
+          106.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          206.0,
+          2.0,
+          2.0,
+          19417.47573,
+          72.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          487.0,
+          1.0,
+          1.0,
+          4106.776181,
+          90.5,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          512.0,
+          1.0,
+          1.0,
+          3906.25,
+          81.5,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          525.0,
+          1.0,
+          1.0,
+          3809.52381,
+          63.0,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      },
+      {
+        "feature_tuple": [
+          560.0,
+          1.0,
+          1.0,
+          3571.428571,
+          81.5,
+          0.0
+        ],
+        "splits": [
+          "dev",
+          "holdout"
+        ]
+      }
+    ],
+    "exact_feature_tuple_overlaps": 31999,
+    "shared_record_ids": [],
+    "shared_record_ids_total": 0
+  },
+  "interpretation": [
+    "Exact feature matches may occur by coincidence.",
+    "Zero exact matches does NOT prove independence.",
+    "This tool does not validate labels.",
+    "This report contains holdout information: do not show it to the model-selection analyst before the model and threshold are frozen."
+  ],
+  "splits": {
+    "dev": {
+      "campaigns": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS GoldenEye - Attempted",
+        "DoS Hulk",
+        "DoS Hulk - Attempted",
+        "DoS Slowhttptest",
+        "DoS Slowhttptest - Attempted",
+        "DoS Slowloris",
+        "DoS Slowloris - Attempted",
+        "FTP-Patator",
+        "FTP-Patator - Attempted",
+        "Heartbleed",
+        "Infiltration",
+        "Infiltration - Attempted",
+        "Infiltration - Portscan",
+        "SSH-Patator",
+        "SSH-Patator - Attempted",
+        "Web Attack - Brute Force",
+        "Web Attack - Brute Force - Attempted",
+        "Web Attack - SQL Injection",
+        "Web Attack - SQL Injection - Attempted",
+        "Web Attack - XSS",
+        "Web Attack - XSS - Attempted"
+      ],
+      "class_counts": {
+        "attack": 258397,
+        "benign": 1294017,
+        "unlabeled": 0
+      },
+      "duplicate_ids_within": [],
+      "environments": [
+        "monday",
+        "thursday",
+        "tuesday",
+        "wednesday"
+      ],
+      "event_ids": [
+        "thursday:Infiltration",
+        "thursday:Infiltration - Attempted",
+        "thursday:Infiltration - Portscan",
+        "thursday:Web Attack - Brute Force",
+        "thursday:Web Attack - Brute Force - Attempted",
+        "thursday:Web Attack - SQL Injection",
+        "thursday:Web Attack - SQL Injection - Attempted",
+        "thursday:Web Attack - XSS",
+        "thursday:Web Attack - XSS - Attempted",
+        "tuesday:FTP-Patator",
+        "tuesday:FTP-Patator - Attempted",
+        "tuesday:SSH-Patator",
+        "tuesday:SSH-Patator - Attempted",
+        "wednesday:DoS GoldenEye",
+        "wednesday:DoS GoldenEye - Attempted",
+        "wednesday:DoS Hulk",
+        "wednesday:DoS Hulk - Attempted",
+        "wednesday:DoS Slowhttptest",
+        "wednesday:DoS Slowhttptest - Attempted",
+        "wednesday:DoS Slowloris",
+        "wednesday:DoS Slowloris - Attempted",
+        "wednesday:Heartbleed"
+      ],
+      "missing_required_columns": [],
+      "n_events": 22,
+      "n_rows": 1552414,
+      "optional_meta_present": [
+        "label",
+        "environment",
+        "campaign",
+        "event_id"
+      ],
+      "path": "data/real/cicids2017_dev.csv",
+      "sha256": "9a42dc0e9ca64832f11233abf269153c48218e4021c400bcaa5cf4622c979fc2",
+      "unscored_rows": 0
+    },
+    "holdout": {
+      "campaigns": [
+        "BENIGN",
+        "Botnet",
+        "Botnet - Attempted",
+        "DDoS",
+        "Portscan"
+      ],
+      "class_counts": {
+        "attack": 259013,
+        "benign": 288544,
+        "unlabeled": 0
+      },
+      "duplicate_ids_within": [],
+      "environments": [
+        "friday"
+      ],
+      "event_ids": [
+        "friday:Botnet",
+        "friday:Botnet - Attempted",
+        "friday:DDoS",
+        "friday:Portscan"
+      ],
+      "missing_required_columns": [],
+      "n_events": 4,
+      "n_rows": 547557,
+      "optional_meta_present": [
+        "label",
+        "environment",
+        "campaign",
+        "event_id"
+      ],
+      "path": "data/real/cicids2017_holdout.csv",
+      "sha256": "7b2a15e23916f21630607f27ff40245ad43cadcdd4392e1b6394e06cedf79958",
+      "unscored_rows": 0
+    }
+  },
+  "warnings": []
+}

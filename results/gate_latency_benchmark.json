@@ -1,0 +1,1 @@
+{"analysis":"gate verdict latency (full run_job authorize path)","budget_note":"freshness window is250000000 ns; headroom = budget/p99","iterations":100000,"latency_ns":{"max":24103308,"mean":31715,"p50":21608,"p95":33209,"p99":59644},"promotion":"evidence only — no promotion implied","rejected":0,"state_persistence":"persist-before-accept included (real file write)"}

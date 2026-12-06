@@ -1,0 +1,25 @@
+# Build artifacts & caches (never packaged)
+grid_defender_core/target/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local experiment scratch (committed results live in results/)
+*.log
+
+# OS noise
+.DS_Store
+.hypothesis/
+
+# fuzz campaign containment (belt; primary fix is scratch-dir in gate_fuzz.rs)
+fz-*
+tmp/gate_fuzz_state_*
+Xtmp/
+*tmp/gate_fuzz_state_*.json
+gate_fuzz_scratch_*/

@@ -1,0 +1,246 @@
+{
+  "analysis": "baseline comparison on the locked CIC-IDS2017 split",
+  "caveats": [
+    "Baselines are POST-HOC comparison models, not governance-frozen; nothing here is promoted.",
+    "Full-dev Youden is a documented simplification vs the frozen protocol's train/val split (favors baselines slightly; never touches holdout).",
+    "Single benchmark, schedule-derived labels; metrics are comparative evidence only.",
+    "Bootstrap CIs quantify sampling variability on this holdout only."
+  ],
+  "dev_n": 1552414,
+  "dev_sha256": "9a42dc0e9ca64832f11233abf269153c48218e4021c400bcaa5cf4622c979fc2",
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.13.18",
+    "sklearn": "1.6.1"
+  },
+  "holdout_n": 547557,
+  "holdout_sha256": "7b2a15e23916f21630607f27ff40245ad43cadcdd4392e1b6394e06cedf79958",
+  "invalid_rows": {
+    "dev": 0,
+    "holdout": 0
+  },
+  "model_sha256": "1ffd2a3be8d0cb3c219870c36bde811f2b8ea624d985164e13e3849bafb78fb8",
+  "promotion": "not_performed",
+  "protocol": {
+    "features": "same six frozen features, same order",
+    "post_hoc": true,
+    "preprocessing": "frozen model means/scales reused for all baselines (no re-fit)",
+    "seed": 20261204,
+    "split": "dev=mon-thu, holdout=fri (identical to frozen eval)",
+    "thresholds": "Youden-J on dev scores only for baselines; frozen threshold for the reference row; holdout labels never used for selection"
+  },
+  "results": [
+    {
+      "dev_youden_threshold_for_info": 0.056472519715446555,
+      "fit_s": null,
+      "holdout": {
+        "adr": 0.8876658700528545,
+        "bootstrap_95ci": {
+          "adr": {
+            "B": 500,
+            "hi": 0.888849,
+            "lo": 0.886451
+          },
+          "f1": {
+            "B": 500,
+            "hi": 0.83421,
+            "lo": 0.832043
+          },
+          "fpr": {
+            "B": 500,
+            "hi": 0.219943,
+            "lo": 0.217093
+          },
+          "precision": {
+            "B": 500,
+            "hi": 0.786283,
+            "lo": 0.783401
+          }
+        },
+        "confusion": {
+          "fn": 29096,
+          "fp": 63051,
+          "tn": 225493,
+          "tp": 229917
+        },
+        "ddos_subset": {
+          "adr": 1.0,
+          "detected": 95144,
+          "n": 95144
+        },
+        "f1": 0.8330612829064769,
+        "fpr": 0.21851433403571033,
+        "n": 547557,
+        "precision": 0.7847853690505447
+      },
+      "name": "frozen_logistic_reference",
+      "params": {
+        "kind": "logistic_regression",
+        "training_note": "REAL dataset training: CIC-IDS2017 dev split (monday-thursday environments), file sha256=9a42dc0e9ca64832f11233abf269153c48218e4021c400bcaa5cf4622c979fc2. Rows validated fail-closed (invalid excluded, counted: {}). Standardization fit on train portion only; Youden-J threshold on validation portion; frozen at save. NOT tuned on holdout (friday). Labels derive from the testbed attack schedule (datas"
+      },
+      "threshold": 0.05647725662794709,
+      "threshold_selection": "FROZEN in model file (train/val Youden on dev; untouched here)"
+    },
+    {
+      "fit_s": 15.0,
+      "holdout": {
+        "adr": 0.9970812275831715,
+        "bootstrap_95ci": {
+          "adr": {
+            "B": 500,
+            "hi": 0.997293,
+            "lo": 0.996873
+          },
+          "f1": {
+            "B": 500,
+            "hi": 0.853667,
+            "lo": 0.851872
+          },
+          "fpr": {
+            "B": 500,
+            "hi": 0.308096,
+            "lo": 0.304803
+          },
+          "precision": {
+            "B": 500,
+            "hi": 0.74632,
+            "lo": 0.74356
+          }
+        },
+        "confusion": {
+          "fn": 756,
+          "fp": 88431,
+          "tn": 200113,
+          "tp": 258257
+        },
+        "ddos_subset": {
+          "adr": 0.9997792819305473,
+          "detected": 95123,
+          "n": 95144
+        },
+        "f1": 0.8527540816343379,
+        "fpr": 0.3064731895308861,
+        "n": 547557,
+        "precision": 0.7449262737677681
+      },
+      "name": "isolation_forest",
+      "params": {
+        "contamination": "auto",
+        "n_estimators": 200,
+        "score": "-score_samples (higher = more anomalous)"
+      },
+      "threshold": 0.39032293920292815,
+      "threshold_selection": "Youden-J on DEV scores only (full-dev variant; holdout untouched)"
+    },
+    {
+      "fit_s": 294.9,
+      "holdout": {
+        "adr": 0.9942898618988236,
+        "bootstrap_95ci": {
+          "adr": {
+            "B": 500,
+            "hi": 0.994574,
+            "lo": 0.993985
+          },
+          "f1": {
+            "B": 500,
+            "hi": 0.994493,
+            "lo": 0.994084
+          },
+          "fpr": {
+            "B": 500,
+            "hi": 0.0054,
+            "lo": 0.004859
+          },
+          "precision": {
+            "B": 500,
+            "hi": 0.994587,
+            "lo": 0.993985
+          }
+        },
+        "confusion": {
+          "fn": 1479,
+          "fp": 1483,
+          "tn": 287061,
+          "tp": 257534
+        },
+        "ddos_subset": {
+          "adr": 0.9991171277221895,
+          "detected": 95060,
+          "n": 95144
+        },
+        "f1": 0.9942821844294731,
+        "fpr": 0.005139597427082178,
+        "n": 547557,
+        "precision": 0.9942745070786859
+      },
+      "name": "random_forest",
+      "params": {
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "n_estimators": 200,
+        "score": "predict_proba[:,1]"
+      },
+      "threshold": 0.2483629050513753,
+      "threshold_selection": "Youden-J on DEV scores only (full-dev variant; holdout untouched)"
+    },
+    {
+      "fit_s": 61.0,
+      "holdout": {
+        "adr": 0.9774837556416087,
+        "bootstrap_95ci": {
+          "adr": {
+            "B": 500,
+            "hi": 0.978061,
+            "lo": 0.976946
+          },
+          "f1": {
+            "B": 500,
+            "hi": 0.984117,
+            "lo": 0.983408
+          },
+          "fpr": {
+            "B": 500,
+            "hi": 0.009083,
+            "lo": 0.008363
+          },
+          "precision": {
+            "B": 500,
+            "hi": 0.990578,
+            "lo": 0.98975
+          }
+        },
+        "confusion": {
+          "fn": 5832,
+          "fp": 2520,
+          "tn": 286024,
+          "tp": 253181
+        },
+        "ddos_subset": {
+          "adr": 0.9997477507777685,
+          "detected": 95120,
+          "n": 95144
+        },
+        "f1": 0.983773513057737,
+        "fpr": 0.008733503382499723,
+        "n": 547557,
+        "precision": 0.9901447393635535
+      },
+      "name": "mlp_32",
+      "params": {
+        "batch_size": 256,
+        "early_stopping": true,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "max_iter": 60,
+        "n_iter": 32,
+        "score": "predict_proba[:,1]",
+        "solver": "adam"
+      },
+      "threshold": 0.20538756942952563,
+      "threshold_selection": "Youden-J on DEV scores only (full-dev variant; holdout untouched)"
+    }
+  ],
+  "wall_time_s": 405.4
+}

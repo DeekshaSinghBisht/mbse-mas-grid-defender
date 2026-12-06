@@ -1,0 +1,94 @@
+{
+  "cross_split": {
+    "campaign_overlap": {},
+    "environment_overlap": {},
+    "exact_feature_tuple_overlap_examples": [],
+    "exact_feature_tuple_overlaps": 0,
+    "shared_record_ids": []
+  },
+  "interpretation": [
+    "Exact feature matches may occur by coincidence.",
+    "Zero exact matches does NOT prove independence.",
+    "This tool does not validate labels.",
+    "This report contains holdout information: do not show it to the model-selection analyst before the model and threshold are frozen."
+  ],
+  "splits": {
+    "dev": {
+      "campaigns": [
+        "camp-dev"
+      ],
+      "class_counts": {
+        "attack": 600,
+        "benign": 600,
+        "unlabeled": 0
+      },
+      "duplicate_ids_within": [],
+      "environments": [
+        "env-sim-a"
+      ],
+      "event_ids": [
+        "dev-ev-000",
+        "dev-ev-001",
+        "dev-ev-002",
+        "dev-ev-003",
+        "dev-ev-004",
+        "dev-ev-005",
+        "dev-ev-006",
+        "dev-ev-007",
+        "dev-ev-008",
+        "dev-ev-009",
+        "dev-ev-010",
+        "dev-ev-011"
+      ],
+      "missing_required_columns": [],
+      "n_events": 12,
+      "n_rows": 1200,
+      "optional_meta_present": [
+        "label",
+        "environment",
+        "campaign",
+        "event_id"
+      ],
+      "path": "data/fixtures/synthetic_dev.csv",
+      "sha256": "97903a3ef0fad547a8e8ea9b5b0f1f1bc48dee1f6f6b84fea31ac7025d2996f8",
+      "unscored_rows": 0
+    },
+    "holdout": {
+      "campaigns": [
+        "camp-hold"
+      ],
+      "class_counts": {
+        "attack": 400,
+        "benign": 400,
+        "unlabeled": 0
+      },
+      "duplicate_ids_within": [],
+      "environments": [
+        "env-sim-b"
+      ],
+      "event_ids": [
+        "hold-ev-000",
+        "hold-ev-001",
+        "hold-ev-002",
+        "hold-ev-003",
+        "hold-ev-004",
+        "hold-ev-005",
+        "hold-ev-006",
+        "hold-ev-007"
+      ],
+      "missing_required_columns": [],
+      "n_events": 8,
+      "n_rows": 800,
+      "optional_meta_present": [
+        "label",
+        "environment",
+        "campaign",
+        "event_id"
+      ],
+      "path": "data/fixtures/synthetic_holdout.csv",
+      "sha256": "1e5487dc0a9c468b53e89bc83bb373fea37d0bae43eba5fe34980f6200154cf1",
+      "unscored_rows": 0
+    }
+  },
+  "warnings": []
+}

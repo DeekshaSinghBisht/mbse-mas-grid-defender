@@ -1,0 +1,340 @@
+[
+  {
+    "component": "Classical_COTS",
+    "environment": "LEO_ISS",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 10.5,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 1.095,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Classical_RadHard",
+    "environment": "LEO_ISS",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 10.5,
+    "tid_failure_risk": "LOW",
+    "see_events_per_mission": 0.0011,
+    "see_risk": "LOW",
+    "recommended_hardening": [
+      "Standard COTS acceptable for short missions"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Quantum_Control_Classical",
+    "environment": "LEO_ISS",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 10.5,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 0.1095,
+    "see_risk": "HIGH",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  },
+  {
+    "component": "Quantum_Processor",
+    "environment": "LEO_ISS",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 10.5,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 109.5,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  },
+  {
+    "component": "Classical_COTS",
+    "environment": "LEO_SSO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 31.5,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 5.475,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Classical_RadHard",
+    "environment": "LEO_SSO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 31.5,
+    "tid_failure_risk": "MODERATE",
+    "see_events_per_mission": 0.0055,
+    "see_risk": "LOW",
+    "recommended_hardening": [
+      "Standard COTS acceptable for short missions"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Quantum_Control_Classical",
+    "environment": "LEO_SSO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 31.5,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 0.5475,
+    "see_risk": "HIGH",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  },
+  {
+    "component": "Quantum_Processor",
+    "environment": "LEO_SSO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 31.5,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 547.5,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  },
+  {
+    "component": "Classical_COTS",
+    "environment": "GEO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 105.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 10.95,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Classical_RadHard",
+    "environment": "GEO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 105.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 0.011,
+    "see_risk": "MODERATE",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Quantum_Control_Classical",
+    "environment": "GEO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 105.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 1.095,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  },
+  {
+    "component": "Quantum_Processor",
+    "environment": "GEO",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 105.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 1095.0,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  },
+  {
+    "component": "Classical_COTS",
+    "environment": "DEEP_SPACE",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 210.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 21.9,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Classical_RadHard",
+    "environment": "DEEP_SPACE",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 210.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 0.0219,
+    "see_risk": "MODERATE",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)"
+    ],
+    "quantum_specific": [
+      "Use rad-hard microcontroller for control loop",
+      "Implement watchdog timer and safe-mode on SEU detection",
+      "Store critical parameters in radiation-tolerant memory (FeRAM/MRAM)"
+    ]
+  },
+  {
+    "component": "Quantum_Control_Classical",
+    "environment": "DEEP_SPACE",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 210.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 2.19,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  },
+  {
+    "component": "Quantum_Processor",
+    "environment": "DEEP_SPACE",
+    "mission_years": 3.0,
+    "estimated_tid_krad": 210.0,
+    "tid_failure_risk": "CRITICAL",
+    "see_events_per_mission": 2190.0,
+    "see_risk": "CRITICAL",
+    "recommended_hardening": [
+      "Increase aluminum shielding to 5-10 mm equivalent",
+      "Use radiation-hardened components (TID > 100 krad)",
+      "Implement EDAC (error detection and correction) memory",
+      "Use triple modular redundancy (TMR) for logic",
+      "Latch-up current limiters and watchdog timers"
+    ],
+    "quantum_specific": [
+      "Shield qubits with high-Z material (Pb, W) for gamma attenuation",
+      "Operate quantum processor at cryogenic temp (reduces thermal noise)",
+      "Implement quantum error correction (surface code) for radiation-induced errors",
+      "Use dynamical decoupling to mitigate quasiparticle bursts",
+      "Place quantum processor in deepest shielded section of spacecraft"
+    ]
+  }
+]

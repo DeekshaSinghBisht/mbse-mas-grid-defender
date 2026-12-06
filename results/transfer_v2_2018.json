@@ -1,0 +1,134 @@
+{
+ "analysis": "transfer-v2 single 2018 read (pre-registered)",
+ "protocol": "docs/transfer_v2_protocol.md",
+ "test_file": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+ "test_file_sha256": "a5f4a1c2689e0aa6566c03a58466de9c407c0be0cbd3cc69306544026611be04",
+ "valid_rows": 1048575,
+ "selected_candidate": "T4_rf_quantile_v2",
+ "success_bar": "ADR>=0.50 and FPR<=0.10 at frozen threshold",
+ "success_bar_met": false,
+ "candidates": {
+  "T1_logistic_raw": {
+   "tp": 67,
+   "fp": 22,
+   "fn": 687675,
+   "tn": 360811,
+   "adr": 9.742025352530455e-05,
+   "fpr": 6.097003322866811e-05,
+   "youden": 3.645022029663644e-05,
+   "adr_ci95": {
+    "lo": 7.672011382404598e-05,
+    "hi": 0.00012370488406225166
+   },
+   "fpr_ci95": {
+    "lo": 4.026598061224934e-05,
+    "hi": 9.231875942503943e-05
+   },
+   "auc": 0.07289466689707871,
+   "per_class": {
+    "DDoS": {
+     "n": 687742,
+     "tpr": 9.742025352530455e-05
+    },
+    "BENIGN": {
+     "n": 360833,
+     "fpr": 6.097003322866811e-05
+    }
+   },
+   "threshold_frozen_from": "2017 dev only (transfer_v2 protocol)",
+   "threshold": 0.05625553440185871
+  },
+  "T2_logistic_v2": {
+   "tp": 0,
+   "fp": 7,
+   "fn": 687742,
+   "tn": 360826,
+   "adr": 0.0,
+   "fpr": 1.939955602730349e-05,
+   "youden": -1.939955602730349e-05,
+   "adr_ci95": {
+    "lo": 0.0,
+    "hi": 5.585579132758938e-06
+   },
+   "fpr_ci95": {
+    "lo": 9.397352540436839e-06,
+    "hi": 4.0047318210374566e-05
+   },
+   "auc": 0.029050768429822363,
+   "per_class": {
+    "DDoS": {
+     "n": 687742,
+     "tpr": 0.0
+    },
+    "BENIGN": {
+     "n": 360833,
+     "fpr": 1.939955602730349e-05
+    }
+   },
+   "threshold_frozen_from": "2017 dev only (transfer_v2 protocol)",
+   "threshold": 0.26633121027667306
+  },
+  "T3_rf_v2": {
+   "tp": 0,
+   "fp": 313,
+   "fn": 687742,
+   "tn": 360520,
+   "adr": 0.0,
+   "fpr": 0.0008674372909351417,
+   "youden": -0.0008674372909351417,
+   "adr_ci95": {
+    "lo": 0.0,
+    "hi": 5.585579132758938e-06
+   },
+   "fpr_ci95": {
+    "lo": 0.0007765484521548629,
+    "hi": 0.0009689536320400868
+   },
+   "auc": 0.8150800109170818,
+   "per_class": {
+    "DDoS": {
+     "n": 687742,
+     "tpr": 0.0
+    },
+    "BENIGN": {
+     "n": 360833,
+     "fpr": 0.0008674372909351417
+    }
+   },
+   "threshold_frozen_from": "2017 dev only (transfer_v2 protocol)",
+   "threshold": 0.2877207208249276
+  },
+  "T4_rf_quantile_v2": {
+   "tp": 0,
+   "fp": 34,
+   "fn": 687742,
+   "tn": 360799,
+   "adr": 0.0,
+   "fpr": 9.42264149897598e-05,
+   "youden": -9.42264149897598e-05,
+   "adr_ci95": {
+    "lo": 0.0,
+    "hi": 5.585579132758938e-06
+   },
+   "fpr_ci95": {
+    "lo": 6.74335922544418e-05,
+    "hi": 0.00013166320321202885
+   },
+   "auc": 0.8438191350864738,
+   "per_class": {
+    "DDoS": {
+     "n": 687742,
+     "tpr": 0.0
+    },
+    "BENIGN": {
+     "n": 360833,
+     "fpr": 9.42264149897598e-05
+    }
+   },
+   "threshold_frozen_from": "2017 dev only (transfer_v2 protocol)",
+   "threshold": 0.2968441274090964
+  }
+ },
+ "promotion": "promotion: not_performed \u2014 proposal only; owner signature required (I-015 \u00a75b / I-019); bar not met \u2014 negative-transfer record extended",
+ "wall_s": 27.2
+}

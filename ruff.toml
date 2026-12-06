@@ -1,0 +1,30 @@
+# Ruff configuration — curated baseline for the research prototype.
+# `make lint` runs `ruff check` (this file supplies the rule set).
+# Philosophy: enforce correctness-adjacent rules (pyflakes, pycodestyle
+# errors/warnings, isort, pyupgrade, bugbear) and skip pure-style rules
+# whose churn outweighs their value in a scientific codebase.
+line-length = 100
+target-version = "py313"
+
+[lint]
+select = [
+    "E",      # pycodestyle errors
+    "W",      # pycodestyle warnings
+    "F",      # pyflakes (undefined names, unused imports/vars)
+    "I",      # import sorting
+    "UP",     # pyupgrade
+    "B",      # flake8-bugbear (common bug patterns)
+]
+ignore = [
+    "E501",   # line length: hand-wrapped for readability, not auto-enforced
+    "B006",   # mutable default arguments: used deliberately in test fixtures
+    "B905",   # zip(strict=): prototype code tolerates unequal lengths
+    "UP042",  # str+Enum → StrEnum: behavior-touching migration, deferred
+]
+
+[lint.per-file-ignores]
+# Test helpers intentionally re-export/import names for fixtures (F401);
+# tests bootstrap sys.path before project imports (E402, path idiom).
+"tests/*" = ["F401", "E402"]
+# Scripts bootstrap sys.path before project imports (E402, path idiom).
+"scripts/*" = ["E402"]

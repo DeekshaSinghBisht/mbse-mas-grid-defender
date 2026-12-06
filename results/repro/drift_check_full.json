@@ -1,0 +1,57 @@
+{
+  "actions": "STOP \u2014 distribution moved; governance re-review required before operational use (memo i015)",
+  "analysis": "feature/score drift check (I-015 condition 2 tool)",
+  "baseline": {
+    "path": "data/real/cicids2017_dev.csv",
+    "rows_scored": 1552414
+  },
+  "incoming": {
+    "path": "data/real/cicids2017_holdout.csv",
+    "rows_scored": 547557
+  },
+  "overall": "FAIL",
+  "per_feature": {
+    "flow_duration": {
+      "ks_D": 0.2403972256634893,
+      "p_value": 0.0,
+      "verdict": "FAIL"
+    },
+    "flow_pkts_s": {
+      "ks_D": 0.20785524547778067,
+      "p_value": 0.0,
+      "verdict": "FAIL"
+    },
+    "pkt_len_mean": {
+      "ks_D": 0.23393533746132264,
+      "p_value": 0.0,
+      "verdict": "FAIL"
+    },
+    "syn_flag_cnt": {
+      "ks_D": 0.1923902626687498,
+      "p_value": 0.0,
+      "verdict": "FAIL"
+    },
+    "tot_bwd_pkts": {
+      "ks_D": 0.2067237888314755,
+      "p_value": 0.0,
+      "verdict": "FAIL"
+    },
+    "tot_fwd_pkts": {
+      "ks_D": 0.23197085842078377,
+      "p_value": 0.0,
+      "verdict": "FAIL"
+    }
+  },
+  "plan": "docs/drift_monitoring_plan.md",
+  "score_drift": null,
+  "thresholds": {
+    "fail_above": 0.1,
+    "note": "heuristics calibrated on observed project drift (dev\u2194holdout D=0.026); NOT a statistical guarantee",
+    "warn_above": 0.05
+  },
+  "wall_time_s": 14.9,
+  "worst_feature": {
+    "ks_D": 0.2403972256634893,
+    "name": "flow_duration"
+  }
+}

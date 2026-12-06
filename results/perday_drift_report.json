@@ -1,0 +1,287 @@
+{
+  "analysis": "per-day generalization + benign-score drift (frozen logistic, governed scorer)",
+  "caveats": [
+    "monday-thursday metrics are IN-SAMPLE (model trained on dev); only friday is out-of-sample.",
+    "Labels derive from the dataset authors' attack schedule, not production ground truth.",
+    "Single capture week; no cross-dataset generalization claim.",
+    "Wilson intervals quantify sampling variability per day only."
+  ],
+  "dev_sha256": "9a42dc0e9ca64832f11233abf269153c48218e4021c400bcaa5cf4622c979fc2",
+  "drift": {
+    "consecutive_days": [
+      {
+        "capped_50000": {
+          "D": 0.06342000000000003,
+          "method": "asymp",
+          "n1": 50000,
+          "n2": 50000,
+          "pvalue": 7.353223076410375e-88
+        },
+        "full": {
+          "D": 0.06335075093567699,
+          "method": "asymp",
+          "n1": 371621,
+          "n2": 315106,
+          "pvalue": 0.0
+        },
+        "pair": "monday_vs_tuesday"
+      },
+      {
+        "capped_50000": {
+          "D": 0.036300000000000054,
+          "method": "asymp",
+          "n1": 50000,
+          "n2": 50000,
+          "pvalue": 4.6677862321035145e-29
+        },
+        "full": {
+          "D": 0.033807940132588254,
+          "method": "asymp",
+          "n1": 315106,
+          "n2": 319119,
+          "pvalue": 7.025113526541049e-158
+        },
+        "pair": "tuesday_vs_wednesday"
+      },
+      {
+        "capped_50000": {
+          "D": 0.026079999999999992,
+          "method": "asymp",
+          "n1": 50000,
+          "n2": 50000,
+          "pvalue": 3.3246799951130254e-15
+        },
+        "full": {
+          "D": 0.025331592173665207,
+          "method": "asymp",
+          "n1": 319119,
+          "n2": 288171,
+          "pvalue": 7.6066153028214e-85
+        },
+        "pair": "wednesday_vs_thursday"
+      },
+      {
+        "capped_50000": {
+          "D": 0.01866000000000001,
+          "method": "asymp",
+          "n1": 50000,
+          "n2": 50000,
+          "pvalue": 5.4217248681792e-08
+        },
+        "full": {
+          "D": 0.015162663770552809,
+          "method": "asymp",
+          "n1": 288171,
+          "n2": 288544,
+          "pvalue": 3.1879517425662676e-29
+        },
+        "pair": "thursday_vs_friday"
+      }
+    ],
+    "interpretation": [
+      "KS p-values at n~1e5 reject for trivial D; read the D magnitude.",
+      "D ~ 0.0x = negligible drift; D approaching 0.5+ = distributions barely overlap (severe drift)."
+    ],
+    "pooled": {
+      "dev_benign_vs_holdout_benign": {
+        "full": {
+          "D": 0.02622501427569557,
+          "method": "asymp",
+          "n1": 1294017,
+          "n2": 288544,
+          "pvalue": 2.1417129071679927e-141
+        },
+        "note": "largest single drift signal: training-week benign vs holdout-day benign"
+      }
+    }
+  },
+  "holdout_sha256": "7b2a15e23916f21630607f27ff40245ad43cadcdd4392e1b6394e06cedf79958",
+  "invalid_rows": {
+    "dev": {
+      "n": 0,
+      "reasons": {}
+    },
+    "holdout": {
+      "n": 0,
+      "reasons": {}
+    }
+  },
+  "model_id": "ddos-logistic-cicids2017-dev-v1",
+  "model_sha256": "1ffd2a3be8d0cb3c219870c36bde811f2b8ea624d985164e13e3849bafb78fb8",
+  "model_threshold": 0.05647725662794709,
+  "per_day": {
+    "friday": {
+      "adr": 0.8876658700528545,
+      "adr_wilson95": [
+        0.886444019830011,
+        0.8888762213903931
+      ],
+      "alerts": 292968,
+      "attack_score_quantiles": {
+        "0.5": 0.06727859020200468,
+        "0.95": 0.7951043070354211,
+        "0.99": 0.8448091944801825
+      },
+      "benign_score_quantiles": {
+        "0.5": 0.02123284243730477,
+        "0.95": 0.33751140928718903,
+        "0.99": 0.7910157397569754
+      },
+      "confusion": {
+        "fn": 29096,
+        "fp": 63051,
+        "tn": 225493,
+        "tp": 229917
+      },
+      "f1": 0.8330612829064769,
+      "fpr": 0.21851433403571033,
+      "fpr_wilson95": [
+        0.2170102910149673,
+        0.2200258719355622
+      ],
+      "n": 547557,
+      "n_attack": 259013,
+      "n_benign": 288544,
+      "precision": 0.7847853690505447,
+      "sample_kind": "HOLDOUT (out-of-sample)"
+    },
+    "monday": {
+      "adr": null,
+      "adr_wilson95": [
+        null,
+        null
+      ],
+      "alerts": 101531,
+      "attack_score_quantiles": null,
+      "benign_score_quantiles": {
+        "0.5": 0.02171678962292855,
+        "0.95": 0.323194454062741,
+        "0.99": 0.7313130808353722
+      },
+      "confusion": {
+        "fn": 0,
+        "fp": 101531,
+        "tn": 270090,
+        "tp": 0
+      },
+      "f1": null,
+      "fpr": 0.27321114791682927,
+      "fpr_wilson95": [
+        0.2717808107574047,
+        0.27464617367582556
+      ],
+      "n": 371621,
+      "n_attack": 0,
+      "n_benign": 371621,
+      "precision": 0.0,
+      "sample_kind": "IN-SAMPLE (dev-trained model)"
+    },
+    "thursday": {
+      "adr": 0.9931262177960598,
+      "adr_wilson95": [
+        0.9925043695470702,
+        0.9936968042568094
+      ],
+      "alerts": 138014,
+      "attack_score_quantiles": {
+        "0.5": 0.171624069139494,
+        "0.95": 0.9870939614559356,
+        "0.99": 0.999997443811951
+      },
+      "benign_score_quantiles": {
+        "0.5": 0.021141788242121463,
+        "0.95": 0.3228093359056019,
+        "0.99": 0.7835480556558264
+      },
+      "confusion": {
+        "fn": 508,
+        "fp": 64618,
+        "tn": 223553,
+        "tp": 73396
+      },
+      "f1": 0.6926830189035382,
+      "fpr": 0.22423491607413654,
+      "fpr_wilson95": [
+        0.22271580897118598,
+        0.22576137524299772
+      ],
+      "n": 362075,
+      "n_attack": 73904,
+      "n_benign": 288171,
+      "precision": 0.5318011216253423,
+      "sample_kind": "IN-SAMPLE (dev-trained model)"
+    },
+    "tuesday": {
+      "adr": 0.9968445209409065,
+      "adr_wilson95": [
+        0.9952266582203317,
+        0.9979151786314506
+      ],
+      "alerts": 80505,
+      "attack_score_quantiles": {
+        "0.5": 0.10775087687189634,
+        "0.95": 0.12539132721034746,
+        "0.99": 0.12890860132166193
+      },
+      "benign_score_quantiles": {
+        "0.5": 0.021064421168478707,
+        "0.95": 0.4897913061850705,
+        "0.99": 0.8230489927346228
+      },
+      "confusion": {
+        "fn": 22,
+        "fp": 73555,
+        "tn": 241551,
+        "tp": 6950
+      },
+      "f1": 0.1588989105707786,
+      "fpr": 0.23342938566704538,
+      "fpr_wilson95": [
+        0.23195566426326814,
+        0.2349096065189708
+      ],
+      "n": 322078,
+      "n_attack": 6972,
+      "n_benign": 315106,
+      "precision": 0.08633004161232222,
+      "sample_kind": "IN-SAMPLE (dev-trained model)"
+    },
+    "wednesday": {
+      "adr": 0.9736707206471347,
+      "adr_wilson95": [
+        0.97291559282436,
+        0.9744053489549909
+      ],
+      "alerts": 247234,
+      "attack_score_quantiles": {
+        "0.5": 0.7422465850199933,
+        "0.95": 0.8778892023874525,
+        "0.99": 0.931325122161848
+      },
+      "benign_score_quantiles": {
+        "0.5": 0.02136953249742747,
+        "0.95": 0.30678755348574677,
+        "0.99": 0.7346752646051351
+      },
+      "confusion": {
+        "fn": 4674,
+        "fp": 74387,
+        "tn": 244732,
+        "tp": 172847
+      },
+      "f1": 0.8138668173417617,
+      "fpr": 0.23310113155280632,
+      "fpr_wilson95": [
+        0.23163740748396566,
+        0.23457128124137222
+      ],
+      "n": 496640,
+      "n_attack": 177521,
+      "n_benign": 319119,
+      "precision": 0.6991230979557828,
+      "sample_kind": "IN-SAMPLE (dev-trained model)"
+    }
+  },
+  "promotion": "not_performed",
+  "wall_time_s": 24.4
+}

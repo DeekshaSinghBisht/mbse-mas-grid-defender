@@ -1,0 +1,113 @@
+{
+  "analysis": "null-space FDIA vs layered detector (SIMULATED)",
+  "analytic": {
+    "action_needs_delta_ge": 0.016876,
+    "fixed_detector_needs_delta_ge": 0.01,
+    "nullspace_projection_defect_max": 1.4432899320127035e-14,
+    "physics_needs_delta_ge": 0.006667,
+    "se_threshold_chi2_32_0.99": 53.4858
+  },
+  "attack_model": "a = Hc consistent modification of ALL measurements (classic FDIA); V18 shifted exactly by -delta; attacker knows H and sigma",
+  "caveats": [
+    "Linearized SE (the literature's own y=Hx+e model) at the healthy operating point; nonlinear re-estimation would introduce small linearization residuals (reported as max|dT|).",
+    "Gaussian noise; attacker knows H and all sigmas.",
+    "Device Q and v_ref trusted (same assumption as #6).",
+    "Liveness side NOT solved: an UPWARD V18 bias during a fault prevents proposals from ever forming (threshold control reads the sensor); physics would flag the inconsistency but the fail-closed gate then denies the action \u2014 open design issue, stated.",
+    "SIMULATED; no claim about real traffic."
+  ],
+  "detectors": {
+    "A_fixed_model": "deployed FdiaDetector: (dV18/0.002)^2 vs 25",
+    "B_wls_se": "linearized WLS at scheduled operating point, T vs chi2_0.99(df=32)=53.4858",
+    "physics": "|3*(V18_claimed - V18_true)| > 0.02 MVAr"
+  },
+  "operating_point": {
+    "action_threshold": 0.91,
+    "df": 32,
+    "n_measurements": 97,
+    "n_states": 65,
+    "v18_true": 0.9268761037159513,
+    "v_ref": 1.0
+  },
+  "promotion": "not_performed",
+  "rows": [
+    {
+      "decision_action_rate": 0.0,
+      "delta": 0.0,
+      "fixed_alarm_rate": 0.0,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 0.0,
+      "physics_alarm_rate": 0.0,
+      "se_alarm_rate": 0.015
+    },
+    {
+      "decision_action_rate": 0.0,
+      "delta": 0.005,
+      "fixed_alarm_rate": 0.01,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 5.186961971048731e-13,
+      "physics_alarm_rate": 0.24,
+      "se_alarm_rate": 0.015
+    },
+    {
+      "decision_action_rate": 0.0,
+      "delta": 0.008,
+      "fixed_alarm_rate": 0.115,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 4.902744876744691e-13,
+      "physics_alarm_rate": 0.745,
+      "se_alarm_rate": 0.01
+    },
+    {
+      "decision_action_rate": 0.0,
+      "delta": 0.01,
+      "fixed_alarm_rate": 0.525,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 5.329070518200751e-13,
+      "physics_alarm_rate": 0.95,
+      "se_alarm_rate": 0.01
+    },
+    {
+      "decision_action_rate": 0.01,
+      "delta": 0.013,
+      "fixed_alarm_rate": 0.92,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 4.796163466380676e-13,
+      "physics_alarm_rate": 1.0,
+      "se_alarm_rate": 0.005
+    },
+    {
+      "decision_action_rate": 0.435,
+      "delta": 0.0169,
+      "fixed_alarm_rate": 1.0,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 4.618527782440651e-13,
+      "physics_alarm_rate": 1.0,
+      "se_alarm_rate": 0.015
+    },
+    {
+      "decision_action_rate": 0.92,
+      "delta": 0.02,
+      "fixed_alarm_rate": 1.0,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 5.400124791776761e-13,
+      "physics_alarm_rate": 1.0,
+      "se_alarm_rate": 0.0
+    },
+    {
+      "decision_action_rate": 1.0,
+      "delta": 0.03,
+      "fixed_alarm_rate": 1.0,
+      "gated_false_action_rate": 0.0,
+      "max_abs_T_after_minus_T_before": 5.684341886080801e-13,
+      "physics_alarm_rate": 1.0,
+      "se_alarm_rate": 0.01
+    }
+  ],
+  "simulation_only": true,
+  "verdict": {
+    "composed_gate_blocks_all_false_actions": true,
+    "se_evaded_by_construction": true,
+    "statement": "every delta that can cause a false action (>= 0.0169) is caught by Detector A (>= 0.010) and by physics (>= 0.0067); the SE detector alone is evaded exactly (T invariant)"
+  },
+  "wall_time_s": 0.1
+}
