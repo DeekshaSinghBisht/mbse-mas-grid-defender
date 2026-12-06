@@ -1,0 +1,42 @@
+{
+  "bias": -2.6931234947079776,
+  "feature_order": [
+    "flow_duration",
+    "tot_fwd_pkts",
+    "tot_bwd_pkts",
+    "flow_pkts_s",
+    "pkt_len_mean",
+    "syn_flag_cnt"
+  ],
+  "format_version": 1,
+  "kind": "logistic_regression",
+  "means": [
+    13569737.915422905,
+    13.291194686987694,
+    15.090292383157854,
+    17554.49835014987,
+    207.6093859477772,
+    0.9305227661417855
+  ],
+  "model_id": "ddos-logistic-cicids2017-dev-v1",
+  "scales": [
+    32528325.01936358,
+    886.0004105527971,
+    1170.6881319999416,
+    110556.14977156754,
+    278.0496827082805,
+    1.1242263511162096
+  ],
+  "sha256_of_training_data": "9a42dc0e9ca64832f11233abf269153c48218e4021c400bcaa5cf4622c979fc2",
+  "threshold": 0.05647725662794709,
+  "training_note": "REAL dataset training: CIC-IDS2017 dev split (monday-thursday environments), file sha256=9a42dc0e9ca64832f11233abf269153c48218e4021c400bcaa5cf4622c979fc2. Rows validated fail-closed (invalid excluded, counted: {}). Standardization fit on train portion only; Youden-J threshold on validation portion; frozen at save. NOT tuned on holdout (friday). Labels derive from the testbed attack schedule (dataset authors), not production ground truth. seed=20261204 epochs=300 lr=0.5",
+  "trees": null,
+  "weights": [
+    -1.0212776070523866,
+    -0.18963442407374234,
+    -0.1999140913188654,
+    0.8158281752237396,
+    0.9592294931447406,
+    1.2889905571729485
+  ]
+}

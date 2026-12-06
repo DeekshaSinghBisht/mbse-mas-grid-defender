@@ -1,0 +1,42 @@
+{
+  "bias": -1.5969228953597603,
+  "feature_order": [
+    "flow_duration",
+    "tot_fwd_pkts",
+    "tot_bwd_pkts",
+    "flow_pkts_s",
+    "pkt_len_mean",
+    "syn_flag_cnt"
+  ],
+  "format_version": 1,
+  "kind": "logistic_regression",
+  "means": [
+    12687127.343228491,
+    7.16685717697291,
+    8.400000514185008,
+    69636.47772572814,
+    97.96847804273727,
+    0.19276910193732055
+  ],
+  "model_id": "candidate-pooled_2017_2018-logistic",
+  "scales": [
+    31275307.897882786,
+    418.08355646087455,
+    572.2156138329747,
+    293511.9520918091,
+    160.80576713134107,
+    0.6075907269140344
+  ],
+  "sha256_of_training_data": "",
+  "threshold": 0.17928248314769468,
+  "training_note": "CANDIDATE \u2014 NOT PROMOTED. Pooled cross-year training experiment (I-019 direction); recipe identical to freeze_logistic_model; test day never seen.",
+  "trees": null,
+  "weights": [
+    -0.8018029981820822,
+    -0.0308820049090982,
+    -0.05283589269724526,
+    0.5301915068700411,
+    0.04900496395659126,
+    0.2912472128837877
+  ]
+}

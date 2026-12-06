@@ -1,0 +1,236 @@
+{
+  "analysis": "I-019 re-entry condition 1: candidate slate (RF, MLP-32) cross-dataset validation on CSE-CIC-IDS2018 \u2014 EVIDENCE ONLY, no promotion",
+  "memo_condition": "I-019 (docs/governance_memo_i019.md) condition: cross-dataset validation of the candidate slate \u2014 this file records the result; promotion still requires ALL memo conditions + human sign-off",
+  "metrics": {
+    "frozen_logistic": {
+      "ADR_Botnet": {
+        "flagged": 3,
+        "n": 286191,
+        "rate": 1.048250993217816e-05,
+        "wilson95": [
+          3.5650056063744842e-06,
+          3.0822262768307836e-05
+        ]
+      },
+      "ADR_DDoS": {
+        "flagged": 67,
+        "n": 687742,
+        "rate": 9.742025352530455e-05,
+        "wilson95": [
+          7.672011382404598e-05,
+          0.00012370488406225166
+        ]
+      },
+      "FPR_BENIGN": {
+        "flagged": 171474,
+        "n": 6077131,
+        "rate": 0.028216275081119693,
+        "wilson95": [
+          0.028084919194024626,
+          0.02834822741301937
+        ]
+      },
+      "rate_OOD_attack": {
+        "flagged": 142122,
+        "n": 815867,
+        "rate": 0.17419751013339185,
+        "wilson95": [
+          0.17337604913117285,
+          0.17502203916252126
+        ]
+      },
+      "rate_OTHER": {
+        "flagged": 263027,
+        "n": 380943,
+        "rate": 0.6904628776483621,
+        "wilson95": [
+          0.6889929003858007,
+          0.6919290136647352
+        ]
+      },
+      "threshold": 0.05647725662794709,
+      "threshold_source": "frozen model file"
+    },
+    "mlp_32": {
+      "ADR_Botnet": {
+        "flagged": 36,
+        "n": 286191,
+        "rate": 0.00012579011918613793,
+        "wilson95": [
+          9.086764474895924e-05,
+          0.00017413174669397358
+        ]
+      },
+      "ADR_DDoS": {
+        "flagged": 1844,
+        "n": 687742,
+        "rate": 0.002681238022397934,
+        "wilson95": [
+          0.0025617708830092093,
+          0.002806260788385122
+        ]
+      },
+      "FPR_BENIGN": {
+        "flagged": 517944,
+        "n": 6077131,
+        "rate": 0.0852283750342061,
+        "wilson95": [
+          0.08500664006569733,
+          0.08545063437091105
+        ]
+      },
+      "rate_OOD_attack": {
+        "flagged": 37224,
+        "n": 815867,
+        "rate": 0.04562508350012931,
+        "wilson95": [
+          0.0451744258482529,
+          0.046080019923698964
+        ]
+      },
+      "rate_OTHER": {
+        "flagged": 114452,
+        "n": 380943,
+        "rate": 0.3004438984309989,
+        "wilson95": [
+          0.2989900853707607,
+          0.3019017361291297
+        ]
+      },
+      "threshold": 0.20538756942952563,
+      "threshold_source": "Youden-J on 2017 dev scores (registered candidate procedure)"
+    },
+    "random_forest": {
+      "ADR_Botnet": {
+        "flagged": 43,
+        "n": 286191,
+        "rate": 0.00015024930902788697,
+        "wilson95": [
+          0.00011155550840613303,
+          0.00020236160611188323
+        ]
+      },
+      "ADR_DDoS": {
+        "flagged": 43,
+        "n": 687742,
+        "rate": 6.252344629235963e-05,
+        "wilson95": [
+          4.642129626804934e-05,
+          8.421047699011503e-05
+        ]
+      },
+      "FPR_BENIGN": {
+        "flagged": 402599,
+        "n": 6077131,
+        "rate": 0.06624820165963183,
+        "wilson95": [
+          0.0660507325108862,
+          0.06644621917194524
+        ]
+      },
+      "rate_OOD_attack": {
+        "flagged": 17652,
+        "n": 815867,
+        "rate": 0.021635879377398522,
+        "wilson95": [
+          0.02132242343451335,
+          0.0219538399942524
+        ]
+      },
+      "rate_OTHER": {
+        "flagged": 3222,
+        "n": 380943,
+        "rate": 0.008457958277222576,
+        "wilson95": [
+          0.008172066149597224,
+          0.008753763801187886
+        ]
+      },
+      "threshold": 0.2483629050513753,
+      "threshold_source": "Youden-J on 2017 dev scores (registered candidate procedure)"
+    }
+  },
+  "promotion": "not_performed",
+  "protocol": {
+    "fit": {
+      "mlp_32": {
+        "fit_s": 39.5,
+        "params": {
+          "early_stopping": true,
+          "hidden_layer_sizes": [
+            32
+          ],
+          "max_iter": 60,
+          "n_iter": 32,
+          "random_state": 20261204
+        }
+      },
+      "random_forest": {
+        "fit_s": 220.0,
+        "params": {
+          "max_features": "sqrt",
+          "min_samples_leaf": 2,
+          "n_estimators": 200,
+          "random_state": 20261204
+        }
+      }
+    },
+    "pipeline": "identical to scripts/evaluate_cross_dataset.py (feature map, validation, label groups)",
+    "seed": 20261204,
+    "selection": "NONE from 2018; every candidate reported",
+    "thresholds": "Youden-J on dev scores, frozen BEFORE any 2018 read",
+    "training": "CIC-IDS2017 dev only; exact baseline hyperparameters; seed fixed"
+  },
+  "provenance": {
+    "files": [
+      {
+        "file": "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 1048575,
+        "repeated_header_rows_dropped": 0
+      },
+      {
+        "file": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 1048575,
+        "repeated_header_rows_dropped": 1
+      },
+      {
+        "file": "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 1048575,
+        "repeated_header_rows_dropped": 0
+      },
+      {
+        "file": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 331125,
+        "repeated_header_rows_dropped": 25
+      },
+      {
+        "file": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 1048575,
+        "repeated_header_rows_dropped": 0
+      },
+      {
+        "file": "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 1048575,
+        "repeated_header_rows_dropped": 0
+      },
+      {
+        "file": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 1048575,
+        "repeated_header_rows_dropped": 0
+      },
+      {
+        "file": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 1048575,
+        "repeated_header_rows_dropped": 0
+      },
+      {
+        "file": "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+        "raw_rows": 613104,
+        "repeated_header_rows_dropped": 33
+      }
+    ],
+    "source": "cse-cic-ids2018 (AWS open data) \u2014 see reference JSON for ETags/SHA-256"
+  },
+  "reference_logistic_from": "results/cross_dataset_2018.json",
+  "wall_time_s": 357.2
+}

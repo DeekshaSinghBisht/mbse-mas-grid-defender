@@ -1,0 +1,28 @@
+{
+  "approved": "APPROVED 2026-12-05 (owner; delegated recommendation recorded in docs/governance_memo_i019.md \u00a76 amendment)",
+  "holdout_metrics": {
+    "adr": 0.9942898618988236,
+    "confusion": {
+      "fn": 1479,
+      "fp": 1483,
+      "tn": 287061,
+      "tp": 257534
+    },
+    "fpr": 0.005139597427082178
+  },
+  "kind": "random_forest",
+  "promotion_note": "no model file is bundled \u2014 retrain is deterministic (seeded) and verified by exact threshold/confusion match",
+  "recipe": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "n_estimators": 200,
+    "score": "predict_proba[:,1]"
+  },
+  "scope": "in-domain CIC-IDS2017 only; transfer rejected (C33); not certified (logistic remains certified reference)",
+  "seed": 20261204,
+  "sklearn_retrain": "scripts/evaluate_rf_in_domain.py (reproduces threshold/confusion exactly)",
+  "threshold": 0.2483629050513753,
+  "threshold_selection": "Youden-J on full-dev scores (full-dev variant); frozen; holdout untouched",
+  "training_data": "data/real/cicids2017_dev.csv",
+  "training_data_sha256": null
+}

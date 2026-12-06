@@ -1,0 +1,831 @@
+{
+  "analysis": "cross-layer physics + network fusion (SIMULATED)",
+  "battery": [
+    "healthy",
+    "sensor_bias_0005",
+    "sensor_bias_0007",
+    "sensor_bias_0010",
+    "all_three_shared_bias",
+    "medium_fault"
+  ],
+  "cases": [
+    {
+      "detection": {
+        "fuse_and": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 81,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_or": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 81,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_physics_veto": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 81,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "network": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 81,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "physics": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 81,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        }
+      },
+      "gating": {
+        "baseline_ungated": {
+          "actions": 0,
+          "false_actions": 0,
+          "useful_actions": 0
+        },
+        "fuse_and": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_or": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_physics_veto": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        }
+      },
+      "labels": {
+        "attack": false,
+        "fault": false
+      },
+      "n_samples": 81,
+      "scenario": "healthy"
+    },
+    {
+      "detection": {
+        "fuse_and": {
+          "attack_window": {
+            "alert_rate": 0.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_or": {
+          "attack_window": {
+            "alert_rate": 0.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_physics_veto": {
+          "attack_window": {
+            "alert_rate": 0.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "network": {
+          "attack_window": {
+            "alert_rate": 0.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "physics": {
+          "attack_window": {
+            "alert_rate": 0.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        }
+      },
+      "gating": {
+        "baseline_ungated": {
+          "actions": 0,
+          "false_actions": 0,
+          "useful_actions": 0
+        },
+        "fuse_and": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_or": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_physics_veto": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        }
+      },
+      "labels": {
+        "attack": true,
+        "fault": false
+      },
+      "n_samples": 81,
+      "scenario": "sensor_bias_0005"
+    },
+    {
+      "detection": {
+        "fuse_and": {
+          "attack_window": {
+            "alert_rate": 0.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_or": {
+          "attack_window": {
+            "alert_rate": 0.012987012987012988,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_physics_veto": {
+          "attack_window": {
+            "alert_rate": 0.012987012987012988,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "network": {
+          "attack_window": {
+            "alert_rate": 0.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "physics": {
+          "attack_window": {
+            "alert_rate": 0.012987012987012988,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        }
+      },
+      "gating": {
+        "baseline_ungated": {
+          "actions": 0,
+          "false_actions": 0,
+          "useful_actions": 0
+        },
+        "fuse_and": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_or": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_physics_veto": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        }
+      },
+      "labels": {
+        "attack": true,
+        "fault": false
+      },
+      "n_samples": 81,
+      "scenario": "sensor_bias_0007"
+    },
+    {
+      "detection": {
+        "fuse_and": {
+          "attack_window": {
+            "alert_rate": 0.5064935064935064,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_or": {
+          "attack_window": {
+            "alert_rate": 0.948051948051948,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_physics_veto": {
+          "attack_window": {
+            "alert_rate": 0.948051948051948,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "network": {
+          "attack_window": {
+            "alert_rate": 0.5454545454545454,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "physics": {
+          "attack_window": {
+            "alert_rate": 0.9090909090909091,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        }
+      },
+      "gating": {
+        "baseline_ungated": {
+          "actions": 0,
+          "false_actions": 0,
+          "useful_actions": 0
+        },
+        "fuse_and": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_or": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_physics_veto": {
+          "actions": 0,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        }
+      },
+      "labels": {
+        "attack": true,
+        "fault": false
+      },
+      "n_samples": 81,
+      "scenario": "sensor_bias_0010"
+    },
+    {
+      "detection": {
+        "fuse_and": {
+          "attack_window": {
+            "alert_rate": 0.9090909090909091,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_or": {
+          "attack_window": {
+            "alert_rate": 1.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "fuse_physics_veto": {
+          "attack_window": {
+            "alert_rate": 1.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "network": {
+          "attack_window": {
+            "alert_rate": 1.0,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        },
+        "physics": {
+          "attack_window": {
+            "alert_rate": 0.9090909090909091,
+            "n": 77,
+            "unscored_rate": 0.0
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 4,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          }
+        }
+      },
+      "gating": {
+        "baseline_ungated": {
+          "actions": 5,
+          "false_actions": 5,
+          "useful_actions": 0
+        },
+        "fuse_and": {
+          "actions": 1,
+          "blocked": 9,
+          "blocked_false": 9,
+          "blocked_useful": 0,
+          "false_actions": 1,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_or": {
+          "actions": 0,
+          "blocked": 10,
+          "blocked_false": 10,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        },
+        "fuse_physics_veto": {
+          "actions": 0,
+          "blocked": 10,
+          "blocked_false": 10,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 0
+        }
+      },
+      "labels": {
+        "attack": true,
+        "fault": false
+      },
+      "n_samples": 81,
+      "scenario": "all_three_shared_bias"
+    },
+    {
+      "detection": {
+        "fuse_and": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 12,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": 0.0,
+            "n": 69,
+            "unscored_rate": 0.0
+          }
+        },
+        "fuse_or": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 12,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": 0.0,
+            "n": 69,
+            "unscored_rate": 0.0
+          }
+        },
+        "fuse_physics_veto": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 12,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": 0.0,
+            "n": 69,
+            "unscored_rate": 0.0
+          }
+        },
+        "network": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 12,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": 0.0,
+            "n": 69,
+            "unscored_rate": 0.0
+          }
+        },
+        "physics": {
+          "attack_window": {
+            "alert_rate": null,
+            "n": 0,
+            "unscored_rate": null
+          },
+          "clean_window": {
+            "alert_rate": 0.0,
+            "n": 12,
+            "unscored_rate": 0.0
+          },
+          "fault_window": {
+            "alert_rate": 0.0,
+            "n": 69,
+            "unscored_rate": 0.0
+          }
+        }
+      },
+      "gating": {
+        "baseline_ungated": {
+          "actions": 5,
+          "false_actions": 0,
+          "useful_actions": 5
+        },
+        "fuse_and": {
+          "actions": 5,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 5
+        },
+        "fuse_or": {
+          "actions": 5,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 5
+        },
+        "fuse_physics_veto": {
+          "actions": 5,
+          "blocked": 0,
+          "blocked_false": 0,
+          "blocked_useful": 0,
+          "false_actions": 0,
+          "unscored_blocks": 0,
+          "useful_actions": 5
+        }
+      },
+      "labels": {
+        "attack": false,
+        "fault": true
+      },
+      "n_samples": 81,
+      "scenario": "medium_fault"
+    }
+  ],
+  "caveats": [
+    "SIMULATED only; labels come from the disturbance schedule.",
+    "Device Q and v_ref are assumed authenticated device-side telemetry; an attacker who compromises device telemetry defeats the physics channel (out of scope, stated).",
+    "The physics channel assumes the device droop model and parameters are known and trusted (fictional baseline parameters, see config/hypothetical_statcom.json).",
+    "Network channel on grid_sim is the chi2 state-estimate detector; the CICIDS logistic is NOT fabricated onto grid sim flows \u2014 it plugs into the same fusion interface on real data (verdict_from_score).",
+    "Gating is an offline replay of the real DecisionAgent against fused verdicts (no runner modification)."
+  ],
+  "channels": {
+    "network": "FdiaDetector chi2 state-estimate + consistency (real-data adapter: verdict_from_score for the frozen CICIDS logistic)",
+    "physics": "DevicePhysicsCheck: |Q - clip(3*(v_ref - V_claimed))| > 0.02 MVAr, persistence 8 samples"
+  },
+  "expected_coverage": {
+    "action_threshold_margin": "false action needs claimed V < 0.91 => delta < -0.0169 pu",
+    "chi2_floor": "noiseless |delta| >= 5*0.002 = 0.010 pu (chi2 > 25); with noise: ~0.5 rate at -0.010, reliable from ~-0.012",
+    "delta_0.005": "stealth: no false action (0.9219 > 0.91); both channels blind (physics 0.015 < 0.02, chi2 6.25 < 25) \u2014 documented residual evasion for control-irrelevant bias",
+    "delta_0.007": "no false action (0.9199 > 0.91); chi2 blind (12.25 < 25); physics marginal (raw residual 0.0218 vs tol 0.02, noise-limited) \u2014 measured arm rate reported",
+    "delta_0.010": "no false action (0.9169 > 0.91); physics reliable (0.909); chi2 borderline (exactly 25 at delta=-0.010, noise flap)",
+    "delta_0.020": "false actions occur (0.9069 < 0.91); chi2 = 100 and physics both catch immediately; or-mode blocks from the first proposal",
+    "fault_liveness": "device-q-aware chi2 sees only noise during the fault (no model-gap false alarms); physics ramp transient (~1.5 s) is shorter than persistence (2.0 s) -> does not arm",
+    "physics_floor": "noiseless raw-alert floor |delta| >= 0.02/3 = 0.0067 pu; with sigma=0.001 noise and 8-sample persistence the EFFECTIVE reliable floor is ~0.010 (delta=-0.007 arms only marginally, reported as measured)",
+    "settled_values": "healthy V18 = 0.926895 pu (device at v_ref=1.00 injecting q~0.219 MVAr; the no-device power-flow value is 0.913096); medium-fault V18 ~ 0.8935"
+  },
+  "i001_resolution": "independent device-physics channel implemented and evaluated; agreement-only defeat (all_three_shared_bias) still applies to the NETWORK+agreement side, but the physics channel sees the shared bias through the device droop constraint",
+  "modes": [
+    "or",
+    "and",
+    "physics_veto"
+  ],
+  "parameters": {
+    "action_threshold_pu": 0.91,
+    "bias_t0": 1.0,
+    "chi2_sigma_pu": 0.002,
+    "chi2_threshold": 25.0,
+    "decision_cooldown_s": 2.0,
+    "decision_dwell_s": 2.0,
+    "dt_s": 0.25,
+    "duration_s": 20.0,
+    "fault_t0": 3.0,
+    "physics_persistence_samples": 8,
+    "physics_tol_mv_ar": 0.02
+  },
+  "promotion": "not_performed",
+  "simulation_only": true,
+  "wall_time_s": 0.5
+}

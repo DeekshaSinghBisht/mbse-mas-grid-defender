@@ -1,0 +1,51 @@
+{
+  "analysis": "exhaustive abstract-class model check of gate + journal (P1-P7)",
+  "gate_product": {
+    "n_accepts": 1,
+    "n_combinations": 6804
+  },
+  "journal": {
+    "n_checks": 40
+  },
+  "limits": [
+    "Not a proof over all byte strings or all keys.",
+    "Crypto correctness rests on the cross-language vector battery, not on this model check.",
+    "Single device/session configuration.",
+    "Journal durability under power loss is out of scope (A4)."
+  ],
+  "method": {
+    "abstractions": "exhaustive over abstract classes, not all byte strings; public test key; no power-loss fault injection beyond the injected persistence failure",
+    "gate_product": "full cross-product of 8 abstract dimensions over the REAL authorize() (real HMAC, real state file), expected verdict from an independent first-failure-wins model",
+    "journal": "real ActionJournal (sqlite): blocking-state and ack-binding checks",
+    "sequences": "stateful accept/replay/expiry/corruption/persistence-injection scripts"
+  },
+  "properties": {
+    "P1_envelope": {
+      "violations": 0
+    },
+    "P2_replay_state": {
+      "violations": 0
+    },
+    "P3_fail_closed": {
+      "violations": 0
+    },
+    "P4_freshness": {
+      "violations": 0
+    },
+    "P5_binding": {
+      "violations": 0
+    },
+    "P6_ack": {
+      "violations": 0
+    },
+    "P7_blocking": {
+      "violations": 0
+    }
+  },
+  "result": "PASS",
+  "sequences": {
+    "n_checks": 15
+  },
+  "violations": [],
+  "wall_time_s": 0.5
+}

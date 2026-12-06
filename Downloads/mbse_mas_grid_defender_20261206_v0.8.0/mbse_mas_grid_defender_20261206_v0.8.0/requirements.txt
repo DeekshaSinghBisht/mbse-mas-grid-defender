@@ -1,0 +1,10 @@
+# Pinned Python dependencies for MBSE MAS Grid Defender (research prototype).
+# Verified against Python 3.13 (see docs/experimental_methods.md).
+# Core simulation + tests need: numpy, pytest. pandas/scikit-learn/scipy are
+# used by optional baselines and analysis helpers.
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.17.1
+pytest==9.0.3
+hypothesis==6.148.2

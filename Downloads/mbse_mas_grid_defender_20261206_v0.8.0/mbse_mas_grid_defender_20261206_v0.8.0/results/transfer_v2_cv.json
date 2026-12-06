@@ -1,0 +1,263 @@
+{
+ "selection_rule": "mean FPR<=0.10 -> max mean ADR",
+ "selected": "T4_rf_quantile_v2",
+ "aggregate": {
+  "T1_logistic_raw": {
+   "mean_fpr": 0.1485950592991538,
+   "mean_adr": 0.345877698227167,
+   "mean_youden": 0.23761311493106405,
+   "n_adr_folds": 3,
+   "folds": [
+    {
+     "tp": 0,
+     "fp": 100184,
+     "fn": 0,
+     "tn": 271437,
+     "adr": NaN,
+     "fpr": 0.26958648730830603,
+     "youden": NaN,
+     "candidate": "T1_logistic_raw",
+     "held_out": "monday",
+     "threshold": 0.08510817877528798,
+     "fit_rows": 400000,
+     "wall_s": 3.4
+    },
+    {
+     "tp": 502,
+     "fp": 6434,
+     "fn": 73402,
+     "tn": 281737,
+     "adr": 0.006792595799956701,
+     "fpr": 0.022327021108994313,
+     "youden": -0.015534425309037612,
+     "candidate": "T1_logistic_raw",
+     "held_out": "thursday",
+     "threshold": 0.5025670748813671,
+     "fit_rows": 400000,
+     "wall_s": 3.6
+    },
+    {
+     "tp": 6950,
+     "fp": 73408,
+     "fn": 22,
+     "tn": 241698,
+     "adr": 0.9968445209409065,
+     "fpr": 0.2329628759845893,
+     "youden": 0.7638816449563172,
+     "candidate": "T1_logistic_raw",
+     "held_out": "tuesday",
+     "threshold": 0.06624488980736924,
+     "fit_rows": 400000,
+     "wall_s": 3.7
+    },
+    {
+     "tp": 6035,
+     "fp": 22180,
+     "fn": 171486,
+     "tn": 296939,
+     "adr": 0.03399597794063801,
+     "fpr": 0.06950385279472548,
+     "youden": -0.035507874854087476,
+     "candidate": "T1_logistic_raw",
+     "held_out": "wednesday",
+     "threshold": 0.120072603349696,
+     "fit_rows": 400000,
+     "wall_s": 4.2
+    }
+   ]
+  },
+  "T2_logistic_v2": {
+   "mean_fpr": 0.04178227698889703,
+   "mean_adr": 0.013854360495017426,
+   "mean_youden": -0.020787282673303344,
+   "n_adr_folds": 3,
+   "folds": [
+    {
+     "tp": 0,
+     "fp": 23488,
+     "fn": 0,
+     "tn": 348133,
+     "adr": NaN,
+     "fpr": 0.06320417845062577,
+     "youden": NaN,
+     "candidate": "T2_logistic_v2",
+     "held_out": "monday",
+     "threshold": 0.3326047833262265,
+     "fit_rows": 400000,
+     "wall_s": 3.9
+    },
+    {
+     "tp": 574,
+     "fp": 2509,
+     "fn": 73330,
+     "tn": 285662,
+     "adr": 0.0077668326477592555,
+     "fpr": 0.008706635990436234,
+     "youden": -0.0009398033426769783,
+     "candidate": "T2_logistic_v2",
+     "held_out": "thursday",
+     "threshold": 0.46252151960377397,
+     "fit_rows": 400000,
+     "wall_s": 4.0
+    },
+    {
+     "tp": 12,
+     "fp": 13346,
+     "fn": 6960,
+     "tn": 301760,
+     "adr": 0.0017211703958691911,
+     "fpr": 0.042354001510602785,
+     "youden": -0.04063283111473359,
+     "candidate": "T2_logistic_v2",
+     "held_out": "tuesday",
+     "threshold": 0.3081233595201304,
+     "fit_rows": 400000,
+     "wall_s": 4.2
+    },
+    {
+     "tp": 5694,
+     "fp": 16870,
+     "fn": 171827,
+     "tn": 302249,
+     "adr": 0.032075078441423835,
+     "fpr": 0.0528642920039233,
+     "youden": -0.020789213562499465,
+     "candidate": "T2_logistic_v2",
+     "held_out": "wednesday",
+     "threshold": 0.07885527094963563,
+     "fit_rows": 400000,
+     "wall_s": 4.1
+    }
+   ]
+  },
+  "T3_rf_v2": {
+   "mean_fpr": 0.005706130357770267,
+   "mean_adr": 0.20985401783820756,
+   "mean_youden": 0.20280465708380113,
+   "n_adr_folds": 3,
+   "folds": [
+    {
+     "tp": 0,
+     "fp": 623,
+     "fn": 0,
+     "tn": 370998,
+     "adr": NaN,
+     "fpr": 0.0016764391678618807,
+     "youden": NaN,
+     "candidate": "T3_rf_v2",
+     "held_out": "monday",
+     "threshold": 0.36556433047092274,
+     "fit_rows": 400000,
+     "wall_s": 44.4
+    },
+    {
+     "tp": 36898,
+     "fp": 238,
+     "fn": 37006,
+     "tn": 287933,
+     "adr": 0.49926932236414806,
+     "fpr": 0.0008258985116475981,
+     "youden": 0.49844342385250046,
+     "candidate": "T3_rf_v2",
+     "held_out": "thursday",
+     "threshold": 0.22563238271982303,
+     "fit_rows": 400000,
+     "wall_s": 42.0
+    },
+    {
+     "tp": 8,
+     "fp": 722,
+     "fn": 6964,
+     "tn": 314384,
+     "adr": 0.0011474469305794606,
+     "fpr": 0.002291292453967871,
+     "youden": -0.0011438455233884104,
+     "candidate": "T3_rf_v2",
+     "held_out": "tuesday",
+     "threshold": 0.3225447226047058,
+     "fit_rows": 400000,
+     "wall_s": 43.2
+    },
+    {
+     "tp": 22926,
+     "fp": 5754,
+     "fn": 154595,
+     "tn": 313365,
+     "adr": 0.1291452842198951,
+     "fpr": 0.018030891297603716,
+     "youden": 0.11111439292229139,
+     "candidate": "T3_rf_v2",
+     "held_out": "wednesday",
+     "threshold": 0.029446531490168452,
+     "fit_rows": 400000,
+     "wall_s": 44.8
+    }
+   ]
+  },
+  "T4_rf_quantile_v2": {
+   "mean_fpr": 0.007041345702917726,
+   "mean_adr": 0.319869346540493,
+   "mean_youden": 0.31102624409126295,
+   "n_adr_folds": 3,
+   "folds": [
+    {
+     "tp": 0,
+     "fp": 608,
+     "fn": 0,
+     "tn": 371013,
+     "adr": NaN,
+     "fpr": 0.0016360754639807762,
+     "youden": NaN,
+     "candidate": "T4_rf_quantile_v2",
+     "held_out": "monday",
+     "threshold": 0.37180367284474336,
+     "fit_rows": 400000,
+     "wall_s": 44.1
+    },
+    {
+     "tp": 60960,
+     "fp": 1810,
+     "fn": 12944,
+     "tn": 286361,
+     "adr": 0.8248538644728296,
+     "fpr": 0.00628099288269812,
+     "youden": 0.8185728715901315,
+     "candidate": "T4_rf_quantile_v2",
+     "held_out": "thursday",
+     "threshold": 0.21151617069493656,
+     "fit_rows": 400000,
+     "wall_s": 42.9
+    },
+    {
+     "tp": 8,
+     "fp": 677,
+     "fn": 6964,
+     "tn": 314429,
+     "adr": 0.0011474469305794606,
+     "fpr": 0.0021484833675017296,
+     "youden": -0.001001036436922269,
+     "candidate": "T4_rf_quantile_v2",
+     "held_out": "tuesday",
+     "threshold": 0.3119435735467825,
+     "fit_rows": 400000,
+     "wall_s": 44.8
+    },
+    {
+     "tp": 23718,
+     "fp": 5776,
+     "fn": 153803,
+     "tn": 313343,
+     "adr": 0.13360672821807,
+     "fpr": 0.018099831097490277,
+     "youden": 0.11550689712057971,
+     "candidate": "T4_rf_quantile_v2",
+     "held_out": "wednesday",
+     "threshold": 0.03021336234847289,
+     "fit_rows": 400000,
+     "wall_s": 46.3
+    }
+   ]
+  }
+ },
+ "promotion": "promotion: not_performed \u2014 proposal only; owner signature required (I-015 \u00a75b / I-019)"
+}

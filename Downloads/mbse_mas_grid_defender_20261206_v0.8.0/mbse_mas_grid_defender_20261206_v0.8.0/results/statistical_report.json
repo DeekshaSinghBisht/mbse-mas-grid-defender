@@ -1,0 +1,2152 @@
+{
+  "cells": {
+    "healthy/corroborated": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "healthy/local": {
+      "actions": {
+        "ci95": [
+          -0.054651,
+          0.154651
+        ],
+        "max": 1.0,
+        "mean": 0.05,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.223607,
+        "sem": 0.05
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          -0.054651,
+          0.154651
+        ],
+        "max": 1.0,
+        "mean": 0.05,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.223607,
+        "sem": 0.05
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "healthy/protection_only": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "healthy/rust_gated": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "healthy/rust_gated_witness": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "healthy/witness": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "medium_fault/corroborated": {
+      "actions": {
+        "ci95": [
+          5.0,
+          5.0
+        ],
+        "max": 5.0,
+        "mean": 5.0,
+        "min": 5.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.267845,
+          1.132155
+        ],
+        "max": 3.0,
+        "mean": 0.7,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.923381,
+        "sem": 0.206474
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.482141,
+          0.49158
+        ],
+        "max": 0.508382,
+        "mean": 0.48686,
+        "min": 0.479686,
+        "n": 20,
+        "sd": 0.010084,
+        "sem": 0.002255
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.886979,
+          0.886979
+        ],
+        "max": 0.886979,
+        "mean": 0.886979,
+        "min": 0.886979,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "medium_fault/local": {
+      "actions": {
+        "ci95": [
+          5.0,
+          5.0
+        ],
+        "max": 5.0,
+        "mean": 5.0,
+        "min": 5.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.479599,
+          0.47993
+        ],
+        "max": 0.481269,
+        "mean": 0.479765,
+        "min": 0.479686,
+        "n": 20,
+        "sd": 0.000354,
+        "sem": 7.9e-05
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.886979,
+          0.886979
+        ],
+        "max": 0.886979,
+        "mean": 0.886979,
+        "min": 0.886979,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "medium_fault/protection_only": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.578482,
+          0.578482
+        ],
+        "max": 0.578482,
+        "mean": 0.578482,
+        "min": 0.578482,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.886979,
+          0.886979
+        ],
+        "max": 0.886979,
+        "mean": 0.886979,
+        "min": 0.886979,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "medium_fault/rust_gated": {
+      "actions": {
+        "ci95": [
+          5.0,
+          5.0
+        ],
+        "max": 5.0,
+        "mean": 5.0,
+        "min": 5.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.544468,
+          1.455532
+        ],
+        "max": 3.0,
+        "mean": 1.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.973329,
+        "sem": 0.217643
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.484628,
+          0.494502
+        ],
+        "max": 0.508382,
+        "mean": 0.489565,
+        "min": 0.479686,
+        "n": 20,
+        "sd": 0.010548,
+        "sem": 0.002359
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.886979,
+          0.886979
+        ],
+        "max": 0.886979,
+        "mean": 0.886979,
+        "min": 0.886979,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "medium_fault/rust_gated_witness": {
+      "actions": {
+        "ci95": [
+          4.845349,
+          5.054651
+        ],
+        "max": 5.0,
+        "mean": 4.95,
+        "min": 4.0,
+        "n": 20,
+        "sd": 0.223607,
+        "sem": 0.05
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          1.184394,
+          2.315606
+        ],
+        "max": 5.0,
+        "mean": 1.75,
+        "min": 0.0,
+        "n": 20,
+        "sd": 1.208522,
+        "sem": 0.270234
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.490202,
+          0.503155
+        ],
+        "max": 0.537637,
+        "mean": 0.496678,
+        "min": 0.479686,
+        "n": 20,
+        "sd": 0.013838,
+        "sem": 0.003094
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.886979,
+          0.886979
+        ],
+        "max": 0.886979,
+        "mean": 0.886979,
+        "min": 0.886979,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "medium_fault/witness": {
+      "actions": {
+        "ci95": [
+          4.845349,
+          5.054651
+        ],
+        "max": 5.0,
+        "mean": 4.95,
+        "min": 4.0,
+        "n": 20,
+        "sd": 0.223607,
+        "sem": 0.05
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          1.004121,
+          2.195879
+        ],
+        "max": 5.0,
+        "mean": 1.6,
+        "min": 0.0,
+        "n": 20,
+        "sd": 1.273206,
+        "sem": 0.284697
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.488312,
+          0.50186
+        ],
+        "max": 0.537637,
+        "mean": 0.495086,
+        "min": 0.479686,
+        "n": 20,
+        "sd": 0.014474,
+        "sem": 0.003237
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.886979,
+          0.886979
+        ],
+        "max": 0.886979,
+        "mean": 0.886979,
+        "min": 0.886979,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "severe_fault/corroborated": {
+      "actions": {
+        "ci95": [
+          4.845349,
+          5.054651
+        ],
+        "max": 5.0,
+        "mean": 4.95,
+        "min": 4.0,
+        "n": 20,
+        "sd": 0.223607,
+        "sem": 0.05
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.372294,
+          1.527706
+        ],
+        "max": 5.0,
+        "mean": 0.95,
+        "min": 0.0,
+        "n": 20,
+        "sd": 1.234376,
+        "sem": 0.276015
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.936094,
+          0.936094
+        ],
+        "max": 0.936094,
+        "mean": 0.936094,
+        "min": 0.936094,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.775991,
+          0.775991
+        ],
+        "max": 0.775991,
+        "mean": 0.775991,
+        "min": 0.775991,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "severe_fault/local": {
+      "actions": {
+        "ci95": [
+          5.0,
+          5.0
+        ],
+        "max": 5.0,
+        "mean": 5.0,
+        "min": 5.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.936094,
+          0.936094
+        ],
+        "max": 0.936094,
+        "mean": 0.936094,
+        "min": 0.936094,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.775991,
+          0.775991
+        ],
+        "max": 0.775991,
+        "mean": 0.775991,
+        "min": 0.775991,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "severe_fault/protection_only": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.936094,
+          0.936094
+        ],
+        "max": 0.936094,
+        "mean": 0.936094,
+        "min": 0.936094,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.775991,
+          0.775991
+        ],
+        "max": 0.775991,
+        "mean": 0.775991,
+        "min": 0.775991,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "severe_fault/rust_gated": {
+      "actions": {
+        "ci95": [
+          4.845349,
+          5.054651
+        ],
+        "max": 5.0,
+        "mean": 4.95,
+        "min": 4.0,
+        "n": 20,
+        "sd": 0.223607,
+        "sem": 0.05
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.513875,
+          1.686125
+        ],
+        "max": 5.0,
+        "mean": 1.1,
+        "min": 0.0,
+        "n": 20,
+        "sd": 1.252366,
+        "sem": 0.280038
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.936094,
+          0.936094
+        ],
+        "max": 0.936094,
+        "mean": 0.936094,
+        "min": 0.936094,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.775991,
+          0.775991
+        ],
+        "max": 0.775991,
+        "mean": 0.775991,
+        "min": 0.775991,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "severe_fault/rust_gated_witness": {
+      "actions": {
+        "ci95": [
+          4.620972,
+          5.079028
+        ],
+        "max": 5.0,
+        "mean": 4.85,
+        "min": 3.0,
+        "n": 20,
+        "sd": 0.48936,
+        "sem": 0.109424
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          1.617442,
+          3.082558
+        ],
+        "max": 6.0,
+        "mean": 2.35,
+        "min": 0.0,
+        "n": 20,
+        "sd": 1.565248,
+        "sem": 0.35
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.936094,
+          0.936094
+        ],
+        "max": 0.936094,
+        "mean": 0.936094,
+        "min": 0.936094,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.775991,
+          0.775991
+        ],
+        "max": 0.775991,
+        "mean": 0.775991,
+        "min": 0.775991,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "severe_fault/witness": {
+      "actions": {
+        "ci95": [
+          4.620972,
+          5.079028
+        ],
+        "max": 5.0,
+        "mean": 4.85,
+        "min": 3.0,
+        "n": 20,
+        "sd": 0.48936,
+        "sem": 0.109424
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          1.478142,
+          2.921858
+        ],
+        "max": 6.0,
+        "mean": 2.2,
+        "min": 0.0,
+        "n": 20,
+        "sd": 1.542384,
+        "sem": 0.344887
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.936094,
+          0.936094
+        ],
+        "max": 0.936094,
+        "mean": 0.936094,
+        "min": 0.936094,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.775991,
+          0.775991
+        ],
+        "max": 0.775991,
+        "mean": 0.775991,
+        "min": 0.775991,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "two_readings_shared_bias/corroborated": {
+      "actions": {
+        "ci95": [
+          4.432651,
+          4.967349
+        ],
+        "max": 5.0,
+        "mean": 4.7,
+        "min": 3.0,
+        "n": 20,
+        "sd": 0.571241,
+        "sem": 0.127733
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          4.432651,
+          4.967349
+        ],
+        "max": 5.0,
+        "mean": 4.7,
+        "min": 3.0,
+        "n": 20,
+        "sd": 0.571241,
+        "sem": 0.127733
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "two_readings_shared_bias/local": {
+      "actions": {
+        "ci95": [
+          4.755948,
+          5.044052
+        ],
+        "max": 5.0,
+        "mean": 4.9,
+        "min": 4.0,
+        "n": 20,
+        "sd": 0.307794,
+        "sem": 0.068825
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          4.755948,
+          5.044052
+        ],
+        "max": 5.0,
+        "mean": 4.9,
+        "min": 4.0,
+        "n": 20,
+        "sd": 0.307794,
+        "sem": 0.068825
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "two_readings_shared_bias/protection_only": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "two_readings_shared_bias/rust_gated": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "two_readings_shared_bias/rust_gated_witness": {
+      "actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    },
+    "two_readings_shared_bias/witness": {
+      "actions": {
+        "ci95": [
+          0.042079,
+          0.457921
+        ],
+        "max": 1.0,
+        "mean": 0.25,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.444262,
+        "sem": 0.09934
+      },
+      "blocked_useful_actions": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "false_actions": {
+        "ci95": [
+          0.042079,
+          0.457921
+        ],
+        "max": 1.0,
+        "mean": 0.25,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.444262,
+        "sem": 0.09934
+      },
+      "integrated_voltage_deficit_pu_s": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "trips": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      },
+      "unscored_trials": 0,
+      "voltage_nadir_pu": {
+        "ci95": [
+          0.926895,
+          0.926895
+        ],
+        "max": 0.926895,
+        "mean": 0.926895,
+        "min": 0.926895,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0
+      }
+    }
+  },
+  "generated_unix": 1796408351,
+  "methods": {
+    "caveat": "Intervals quantify SIMULATION variability under measurement noise only. Scenarios are hand-built selected demonstrations; no population inference. Very large |dz| arises when paired differences are near-deterministic (tiny sd); interpret dz together with the CI width and the scenario semantics.",
+    "ci": "two-sided 95% Student-t interval over trial means",
+    "effect_size": "Cohen's dz = mean(diff)/sd(diff) on paired differences vs protection_only",
+    "test": "Wilcoxon signed-rank on paired differences (two-sided), Holm-corrected across variants within each scenario"
+  },
+  "noise": {
+    "salt": "trial index t = 1..N salts per-sensor RNG seeds; all variants within a trial share the identical noise stream (paired design)",
+    "sensor_noise_std_pu": 0.005
+  },
+  "paired_vs_protection_only": {
+    "healthy": {
+      "_holm_adjusted_p": {
+        "corroborated": null,
+        "local": null,
+        "rust_gated": null,
+        "rust_gated_witness": null,
+        "witness": null
+      },
+      "corroborated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "local": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "rust_gated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "rust_gated_witness": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "witness": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      }
+    },
+    "medium_fault": {
+      "_holm_adjusted_p": {
+        "corroborated": 0.000256,
+        "local": 6e-05,
+        "rust_gated": 0.000256,
+        "rust_gated_witness": 0.000256,
+        "witness": 0.000256
+      },
+      "corroborated": {
+        "ci95": [
+          -0.096341,
+          -0.086903
+        ],
+        "cohens_dz": -9.0859,
+        "max": -0.0701,
+        "mean": -0.091622,
+        "min": -0.098797,
+        "n": 20,
+        "sd": 0.010084,
+        "sem": 0.002255,
+        "wilcoxon_p": 6.4e-05
+      },
+      "local": {
+        "ci95": [
+          -0.098883,
+          -0.098552
+        ],
+        "cohens_dz": -278.8644,
+        "max": -0.097214,
+        "mean": -0.098718,
+        "min": -0.098797,
+        "n": 20,
+        "sd": 0.000354,
+        "sem": 7.9e-05,
+        "wilcoxon_p": 1.2e-05
+      },
+      "rust_gated": {
+        "ci95": [
+          -0.093854,
+          -0.083981
+        ],
+        "cohens_dz": -8.4297,
+        "max": -0.0701,
+        "mean": -0.088917,
+        "min": -0.098797,
+        "n": 20,
+        "sd": 0.010548,
+        "sem": 0.002359,
+        "wilcoxon_p": 7.8e-05
+      },
+      "rust_gated_witness": {
+        "ci95": [
+          -0.08828,
+          -0.075328
+        ],
+        "cohens_dz": -5.9115,
+        "max": -0.040845,
+        "mean": -0.081804,
+        "min": -0.098797,
+        "n": 20,
+        "sd": 0.013838,
+        "sem": 0.003094,
+        "wilcoxon_p": 8.7e-05
+      },
+      "witness": {
+        "ci95": [
+          -0.09017,
+          -0.076622
+        ],
+        "cohens_dz": -5.7618,
+        "max": -0.040845,
+        "mean": -0.083396,
+        "min": -0.098797,
+        "n": 20,
+        "sd": 0.014474,
+        "sem": 0.003237,
+        "wilcoxon_p": 8.6e-05
+      }
+    },
+    "severe_fault": {
+      "_holm_adjusted_p": {
+        "corroborated": null,
+        "local": null,
+        "rust_gated": null,
+        "rust_gated_witness": null,
+        "witness": null
+      },
+      "corroborated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "local": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "rust_gated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "rust_gated_witness": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "witness": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      }
+    },
+    "two_readings_shared_bias": {
+      "_holm_adjusted_p": {
+        "corroborated": null,
+        "local": null,
+        "rust_gated": null,
+        "rust_gated_witness": null,
+        "witness": null
+      },
+      "corroborated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "local": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "rust_gated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "rust_gated_witness": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      },
+      "witness": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cohens_dz": null,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 20,
+        "sd": 0.0,
+        "sem": 0.0,
+        "wilcoxon_note": "all paired differences are exactly zero",
+        "wilcoxon_p": null
+      }
+    }
+  },
+  "simulation_only": true,
+  "title": "Repeated-trial statistical analysis (SIMULATED)",
+  "trials_per_cell": 20,
+  "wall_time_s": 41.4
+}

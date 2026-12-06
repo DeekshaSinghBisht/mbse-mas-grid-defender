@@ -1,0 +1,9 @@
+MBSE MAS Grid Defender — release status
+version: v0.8.0
+packaged_date: 2026-12-06
+python_tests: 328 passed (pytest -q, measured at package time)
+rust_tests: 24 passed (cargo test --locked, measured at package time)
+cargo_fmt_check: SKIPPED (cargo not available in packaging env)
+clippy_and_full_suite: make all-checks (authoritative; not re-run here)
+reproduce: bash scripts/reproduce_all.sh --quick   # or --full
+generated_by: scripts/package_project.sh (counts are measured, not copied)

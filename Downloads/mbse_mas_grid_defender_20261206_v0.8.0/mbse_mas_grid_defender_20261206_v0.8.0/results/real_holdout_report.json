@@ -1,0 +1,129 @@
+{
+  "attack_detection_rate": 0.8876658700528545,
+  "bootstrap_95ci": {
+    "adr": {
+      "B": 500,
+      "hi": 0.888849,
+      "lo": 0.886451
+    },
+    "f1": {
+      "B": 500,
+      "hi": 0.83421,
+      "lo": 0.832043
+    },
+    "fpr": {
+      "B": 500,
+      "hi": 0.219943,
+      "lo": 0.217093
+    },
+    "precision": {
+      "B": 500,
+      "hi": 0.786283,
+      "lo": 0.783401
+    }
+  },
+  "caveats": [
+    "Traffic is real testbed capture; labels derive from the dataset authors' attack schedule, not production ground truth.",
+    "Single holdout environment (friday); no cross-dataset generalization claim.",
+    "Bootstrap CIs quantify sampling variability on this holdout only.",
+    "Metrics are detection-performance evidence for the FROZEN model on this dataset; grid-control claims remain simulation-only (docs/results.md)."
+  ],
+  "confusion": {
+    "fn": 29096,
+    "fp": 63051,
+    "tn": 225493,
+    "tp": 229917
+  },
+  "dataset": "data/real/cicids2017_holdout.csv",
+  "dataset_kind": "REAL (CIC-IDS2017 testbed capture, hash-verified mirror)",
+  "dataset_sha256": "7b2a15e23916f21630607f27ff40245ad43cadcdd4392e1b6394e06cedf79958",
+  "ddos_subset": {
+    "adr": 1.0,
+    "detected": 95144,
+    "n": 95144,
+    "note": "campaign == 'DDoS' rows within the locked holdout"
+  },
+  "detection_delay": {
+    "events_missing_timing": [
+      "friday:Botnet - Attempted",
+      "friday:Botnet",
+      "friday:Portscan",
+      "friday:DDoS"
+    ],
+    "max_s": null,
+    "mean_s": null,
+    "min_s": null,
+    "n_with_delay": 0,
+    "note": "delay = first_alert(feature_time) - onset(start_time); null when timing unavailable"
+  },
+  "events_detected": 4,
+  "events_total": 4,
+  "events_undetected": [],
+  "exposure_hours_used": 8.0,
+  "exposure_source": "documented daily capture window 09:00-17:00 (8 h) for the holdout day, from the CIC-IDS2017 schedule (Sharafaldin et al., ICISSP 2018)",
+  "false_alert_count": 63051,
+  "false_alerts_per_hour": 7881.375,
+  "false_alerts_per_hour_note": "null unless benign_exposure_hours supplied by curator",
+  "false_positive_rate": 0.21851433403571033,
+  "holdout_environment": "friday",
+  "model_id": "ddos-logistic-cicids2017-dev-v1",
+  "model_kind": "logistic_regression",
+  "model_sha256": "1ffd2a3be8d0cb3c219870c36bde811f2b8ea624d985164e13e3849bafb78fb8",
+  "model_threshold": 0.05647725662794709,
+  "model_training_note": "REAL dataset training: CIC-IDS2017 dev split (monday-thursday environments), file sha256=9a42dc0e9ca64832f11233abf269153c48218e4021c400bcaa5cf4622c979fc2. Rows validated fail-closed (invalid excluded, counted: {}). Standardization fit on train portion only; Youden-J threshold on validation portion; frozen at save. NOT tuned on holdout (friday). Labels derive from the testbed attack schedule (dataset authors), not production ground truth. seed=20261204 epochs=300 lr=0.5",
+  "n_labeled_scored": 547557,
+  "n_rows_total": 547557,
+  "n_scored": 547557,
+  "n_unlabeled_scored": 0,
+  "n_unscored": 0,
+  "per_campaign": {
+    "BENIGN": {
+      "detected": 63051,
+      "detection_rate": 0.218514,
+      "n": 288544
+    },
+    "Botnet": {
+      "detected": 736,
+      "detection_rate": 1.0,
+      "n": 736
+    },
+    "Botnet - Attempted": {
+      "detected": 161,
+      "detection_rate": 0.039587,
+      "n": 4067
+    },
+    "DDoS": {
+      "detected": 95144,
+      "detection_rate": 1.0,
+      "n": 95144
+    },
+    "Portscan": {
+      "detected": 133876,
+      "detection_rate": 0.841638,
+      "n": 159066
+    }
+  },
+  "per_environment": {
+    "friday": {
+      "attack_detection_rate": 0.8876658700528545,
+      "fn": 29096,
+      "fp": 63051,
+      "fpr": 0.21851433403571033,
+      "n_scored": 547557,
+      "tn": 225493,
+      "tp": 229917
+    }
+  },
+  "promotion": "not_performed",
+  "protocol": {
+    "dataset_hash_verified": true,
+    "holdout_touched_during_training": false,
+    "model_hash_verified": true,
+    "threshold_frozen_in_model": true,
+    "training_data": "dev split only (mon-thu environments)"
+  },
+  "provenance_note": "SHA-256 of raw files matches the mirror's published LFS oids. Bit-for-bit equality to the UNB original is NOT independently verifiable from this mirror (stated caveat). Traffic is real testbed capture; labels derive from the testbed attack schedule by the dataset authors - a research benchmark, not production ground truth.",
+  "timestamp_caveat": "Per-flow timestamps in this export are MM:SS.s without an hour component and are NOT time-ordered, so per-flow onset times and per-flow exposure are NOT derivable from the data. Exposure uses the documented daily capture window instead; no onset times are fabricated.",
+  "unscored": [],
+  "wall_time_s": 16.1
+}

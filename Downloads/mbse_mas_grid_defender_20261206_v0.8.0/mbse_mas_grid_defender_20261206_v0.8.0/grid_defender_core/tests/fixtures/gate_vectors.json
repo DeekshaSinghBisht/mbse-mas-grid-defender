@@ -1,0 +1,275 @@
+{
+  "bus": 18,
+  "device_id": "sim-statcom-bus18",
+  "key_hex": "6d6573682d646566656e6465722d746573742d6b65792d303132333435363738",
+  "note": "Generated via Python control.protocol (cross-language fixtures).",
+  "session_id": "sess-fix",
+  "vectors": [
+    {
+      "command": {
+        "action_id": "act-x1",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "69fcbbe72f55f5cfed52616e8d6f03245c49f598383d21193de0227bb3ecf419",
+        "seq": 0,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": true,
+      "expect_reason": "accepted",
+      "name": "valid_seq0",
+      "now_ms": 10500,
+      "state_initial": null
+    },
+    {
+      "command": {
+        "action_id": "act-x2",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "1543529dec44f28c145d8d09e333707445f204cbf5abe37a2c6d62c9cede87e4",
+        "seq": 1,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": true,
+      "expect_reason": "accepted",
+      "name": "valid_seq1_after_state",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x1",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "69fcbbe72f55f5cfed52616e8d6f03245c49f598383d21193de0227bb3ecf419",
+        "seq": 0,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": false,
+      "expect_reason": "replay_detected",
+      "name": "replay_seq0",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x4",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "0000000000000000000000000000000000000000000000000000000000000000",
+        "seq": 5,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": false,
+      "expect_reason": "mac_invalid",
+      "name": "bad_mac",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x5",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "ac05817a793815153de8d83d4b6b49e8c4b547b90f526af37e3a93409e0311a9",
+        "seq": 5,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": false,
+      "expect_reason": "expired",
+      "name": "expired",
+      "now_ms": 99000,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x6",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "b4d30b84e84f6a06f428b131cd2c88f38e340c27982c0579d6d431fc04c4f581",
+        "seq": 5,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": false,
+      "expect_reason": "not_yet_valid",
+      "name": "not_yet_valid",
+      "now_ms": 9000,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x7",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "d8b6f7943e63da5e395d6ded48d97ee7062b03ddda9a143f682247dcac225a77",
+        "seq": 5,
+        "session_id": "sess-other",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": false,
+      "expect_reason": "session_mismatch",
+      "name": "session_mismatch",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x8",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "80eea3cb63235402f9bb006e82637b5ac375150ff3c4d60af056aece637ffe46",
+        "seq": 5,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1060
+      },
+      "expect_accepted": false,
+      "expect_reason": "v_ref_out_of_envelope",
+      "name": "envelope_violation",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x9",
+        "bus": 18,
+        "device_id": "other-device",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "bf83cd844bba548aedbe4ba74ee9511f28ba1ec530fa9e78937b22b05bb613ba",
+        "seq": 5,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": false,
+      "expect_reason": "device_binding_mismatch",
+      "name": "device_binding_mismatch",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command_raw_json": "{\"type\": \"SimStatcomReferenceV1\", \"device_id\": \"sim-statcom-bus18\", \"bus\": 18, \"v_ref_pu_milli\": 1030.0, \"issued_at_ms\": 10000, \"expires_at_ms\": 12000, \"seq\": 5, \"session_id\": \"sess-fix\", \"action_id\": \"act-x10\", \"simulation_only\": true, \"mac\": \"2b6cc7e3fc80bd3ea15467d25e26334f6be5f5f5676b96f7188218aed7bd5831\"}",
+      "expect_accepted": false,
+      "expect_reason_contains": "parse",
+      "name": "float_json_rejected",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command_raw_json": "{\"type\": \"SimStatcomReferenceV1\", \"device_id\": \"sim-statcom-bus18\", \"bus\": 18, \"v_ref_pu_milli\": 1030, \"issued_at_ms\": 10000, \"expires_at_ms\": 12000, \"seq\": 5, \"session_id\": \"sess-fix\", \"action_id\": \"act-x11\", \"simulation_only\": true, \"mac\": \"f2b1ad3bbab480403adef33bf4fea521350c0d5a0969d7d892f3885649575114\", \"extra\": 1}",
+      "expect_accepted": false,
+      "expect_reason_contains": "parse",
+      "name": "unknown_field_rejected",
+      "now_ms": 10500,
+      "state_initial": {
+        "last_seq": {
+          "sim-statcom-bus18": 0
+        },
+        "session_id": "sess-fix"
+      }
+    },
+    {
+      "command": {
+        "action_id": "act-x12",
+        "bus": 18,
+        "device_id": "sim-statcom-bus18",
+        "expires_at_ms": 12000,
+        "issued_at_ms": 10000,
+        "mac": "19251ad2b2004877908b1f527603e821c15ee13f9d872dfce077c20c5dfffc55",
+        "seq": 5,
+        "session_id": "sess-fix",
+        "simulation_only": true,
+        "type": "SimStatcomReferenceV1",
+        "v_ref_pu_milli": 1030
+      },
+      "expect_accepted": false,
+      "expect_reason_contains": "corrupt_state",
+      "name": "corrupt_state",
+      "now_ms": 10500,
+      "state_initial_raw": "{corrupt"
+    }
+  ]
+}

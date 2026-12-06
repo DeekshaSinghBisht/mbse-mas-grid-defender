@@ -1,0 +1,47 @@
+{
+  "n_samples": 1000,
+  "n_bootstrap": 10000,
+  "seed": 20261206,
+  "metrics": {
+    "adr": {
+      "point_estimate": 1.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0,
+      "n_bootstrap": 10000,
+      "metric": "adr"
+    },
+    "fpr": {
+      "point_estimate": 0.012,
+      "ci_lower": 0.003883495145631068,
+      "ci_upper": 0.022132796780684104,
+      "n_bootstrap": 10000,
+      "metric": "fpr"
+    },
+    "f1": {
+      "point_estimate": 0.9940357852882704,
+      "ci_lower": 0.9888551165146909,
+      "ci_upper": 0.9980769230769231,
+      "n_bootstrap": 10000,
+      "metric": "f1"
+    },
+    "acc": {
+      "point_estimate": 0.994,
+      "ci_lower": 0.989,
+      "ci_upper": 0.998,
+      "n_bootstrap": 10000,
+      "metric": "acc"
+    }
+  },
+  "confusion_matrix": {
+    "tp": 500,
+    "fp": 6,
+    "fn": 0,
+    "tn": 494
+  },
+  "point_metrics": {
+    "adr": 1.0,
+    "fpr": 0.012,
+    "f1": 0.9940357852882704,
+    "acc": 0.994
+  }
+}
