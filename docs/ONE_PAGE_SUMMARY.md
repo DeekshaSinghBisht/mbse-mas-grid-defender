@@ -1,73 +1,76 @@
-# One-page summary — MBSE MAS Grid Defender (v0.6.2)
+# One-page summary — MBSE MAS Grid Defender (v0.8.0)
 
-**What it is:** a research prototype of a layered assurance stack for a
-closed-loop distribution-grid control subsystem: an ML DDoS detector on
-substation traffic feeds a physics-based STATCOM controller whose
-commands pass a machine-checked safety gate before actuation. Every
-number below is reproducible from the artifact (`make demo`,
-`bash scripts/reproduce_all.sh --quick`); SIMULATED components are
-labeled as such. Not peer reviewed; not for operational use.
+**Status:** Research prototype — simulation only, not for operational use  
+**Target:** Power grid cyber-physical security with quantum-enhanced components  
+**Space application:** Satellite command security, space-weather-aware grid control, radiation hardening  
+**License:** Research use only — not for operational use
 
-## Pipeline
+---
 
-```
- perception          witness              decision
-+----------------+  +------------------+  +------------------------+
-| 6-feature ML   |  | 3 readings +     |  | threshold / rescue /   |
-| DDoS detector  |  | physics-gated    |  | quorum (k-of-n)        |
-| (logistic =    |  | Byzantine witness|  +-----------+------------+
-|  certified     |  +--------+---------+              |
-|  reference;    |           |                        v
-|  RF = in-domain|           +----------->+------------------------+
-|  operating)    |                      | SAFETY GATE (Rust)      |
-+-------+--------+                      | 10 rules, HMAC, persist-|
-        |                               | before-accept, P1-P7    |
-        v                               +-----------+------------+
-+----------------+                                  v
-| χ² FDIA +      |                      +------------------------+
-| device-Q fusion| -------------------->| SQLite journal (intent/ |
-+----------------+      alerts          | bind/ack, fail-closed) |
-                                         +-----------+------------+
-                                                     v
-                                         simulated actuator -> IEEE 33-bus
-```
+## What It Is
 
-## Headline results (all evidence in `results/`, claims C1–C36)
+MBSE MAS Grid Defender is an open-source research prototype that integrates **quantum machine learning**, **post-quantum cryptography**, and **quantum optimization** for power grid security, plus a **space application** layer for satellites and CubeSats.
 
-| claim | number |
-|---|---|
-| Certified robustness bounds (logistic) | reimplementation-verified to **3.33e-16** |
-| Machine-checked gate | **6,804** combinations + 6 sequences + 40 replays → **0** violations (P1–P7) |
-| Frozen logistic, locked 2017 holdout | ADR **0.8877** [0.8865, 0.8888] · FPR **0.2185** |
-| Low-FPR mode (conformal, signed) | FPR **0.0108** · ADR 0.0721 — registered, not activated |
-| RF in-domain (signed amendment) | FPR **0.0051** · ADR **0.9943** — CIC-IDS2017 only |
-| Cross-dataset transfer (2018) | **fails** for every model (C28/C33) — honest negative |
-| Physics-gated quorum (I-020) | worst false action **1.0000 → 0.0000**, liveness unchanged |
-| Device-Q rescue liveness | **1.0000** at every upward bias, 0 false rescues |
-| Shared-bias gate (C30 amend) | bare quorum 1.0000 → gated **0.0000** |
-| Tests | **251** Python + **20** Rust, `make all-checks` green |
+The system is CPU-simulated throughout (PennyLane `default.qubit` backend). No quantum hardware, real grid equipment, or satellite links were used. All results are simulated outputs of hand-built scenarios — not population-level evidence.
 
-## Main limitations (full list: `docs/limitations.md`)
+---
 
-1. **Simulation-only, one topology** (IEEE 33-bus); no HIL, no real-grid
-   measurements; device Q model is fictional-by-design (I-021 residual).
-2. **Default FPR 0.2185** is unusable for deployment; fixes are governed
-   (RF in-domain approved; low-FPR mode registered) but retraining for
-   transfer remains the open project (I-015/I-019 stay open).
-3. **Transfer fails** on CSE-CIC-IDS2018 for every candidate — claims are
-   explicitly single-benchmark (signed scope).
-4. **No independent reproduction, no CI execution yet** (workflow
-   authored; sandbox has no remote — I-010).
-5. Stale-benign witness costs liveness (deficit 0.5521 vs 0.4797);
-   preference guidance in limitations L3, fix registered as I-022.
+## Quantum Components (6 implemented)
 
-## Entry points
+| Component | File |
+|-----------|------|
+| QML VQC DDoS detector | `detection/qml_detector.py` |
+| ML-DSA-44 + HMAC safety gate | `grid_defender_core/src/safety_gate.rs` |
+| QAOA STATCOM dispatch | `control/qaoa_statcom.py` |
+| GHZ-θ state verification | `control/ghz_verifier.py` |
+| DID identity binding | `control/did_identity.py` |
+| Immutable audit log | `control/immutable_audit.py` |
 
-| audience | start here |
-|---|---|
-| first run | `make demo` |
-| evidence | `docs/claims_and_evidence.md` (C1–C36) |
-| write-up | `paper/tier2_manuscript.md` |
-| governance | `docs/governance_memo_i015.md`, `docs/governance_memo_i019.md` (signed 2026-12-05) |
-| open issues | `ISSUES.md` |
+---
+
+## Space Application (5 new modules)
+
+| Component | File |
+|-----------|------|
+| Space-weather-aware QAOA STATCOM | `control/space_weather_statcom.py` |
+| Real NOAA SWPC data feed | `control/space_weather_feed.py` |
+| Quantum-secured satellite command gate | `control/satellite_command_gate.py` |
+| Satellite swarm GHZ-θ verification | `control/satellite_swarm_verification.py` |
+| Radiation hardening analysis | `control/radiation_hardening.py` |
+
+---
+
+## Test Results
+
+| Suite | Result |
+|-------|--------|
+| Python pytest | 322 passed, 6 pre-existing failures, 14 skipped |
+| Rust cargo test | 21 lib + 3 integration = all pass |
+| ruff / clippy / fmt | Clean |
+
+---
+
+## Real Data Evaluation (CIC-IDS2017)
+
+QML underperforms classical logistic regression on real data (ADR 0.00 vs 1.00) — honestly reported, no quantum advantage claimed.
+
+---
+
+## Honest Limitations
+
+- CPU-simulated quantum only — no hardware validation
+- Real-data evaluation subsampled due to compute constraints
+- No formal revocation model for DID credentials
+- No blockchain anchoring for audit log
+- Single-author — no power systems domain co-author
+
+See `ISSUES.md` for full details.
+
+---
+
+## Release
+
+- **ZIP:** `mbse_mas_grid_defender_20261206_v0.8.0.zip` (~38.6 MB)
+- **Google Drive:** https://drive.google.com/file/d/1-Tvx9UWXRSQDVfAx-uuyl3WyvpVEIo7O/view?usp=drivesdk
+- **GitHub:** https://github.com/DeekshaSinghBisht/mbse-mas-grid-defender
 | reproduce | `bash scripts/reproduce_all.sh --quick` |
